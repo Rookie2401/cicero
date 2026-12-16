@@ -1,0 +1,681 @@
+{
+  "readerSource": {
+    "repository": "Rookie2401/go-v0",
+    "commit": "89fff56e5857e0abc93385df0f5c32871988282a",
+    "path": "packages/biblia"
+  },
+  "adaptations": [
+    "Cicero author edition: works, groups and source metadata from cicero-works.json",
+    "section-level English side by side; English is plain text and never sent to the Latin analyser",
+    "section notes and separate print page references",
+    "persisted Parallel/Latin/English reader mode; works without English are shown in Latin only",
+    "letters and works without chapters carry their own chapter names",
+    "approved corrections marked ⟨ ⟩, and [add:…], [del:…] and [gap …] labels, taken out for word lookup only",
+    "sentences also cut before a lower-case word in editions that print them so",
+    "full Latin lexicon deferred until the first word tap",
+    "standalone Repository service URL disabled; no automatic sign-in, enrolment or event posts"
+  ],
+  "corpus": {
+    "works": 95,
+    "books": 185,
+    "chapters": 3801,
+    "sections": 12911,
+    "withEnglish": 4680,
+    "approvedCorrections": 23
+  },
+  "works": [
+    {
+      "id": "de-officiis",
+      "books": 3,
+      "latinSha256": "8f7e255c2eecc0f6a03765d4f7c4b768139e7f8282893f69c2c259f8a1a2785f",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-re-publica",
+      "books": 9,
+      "latinSha256": "6313a1a5c65f168522e84f30fe6852ce0734f8e2ada5428a515f31e17b747946",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-legibus",
+      "books": 3,
+      "latinSha256": "d9e32470104cf23f0500be03363bafc8346021cb073eb39417afd15c8a44ddb1",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "academici-libri",
+      "books": 3,
+      "latinSha256": "ddca2f0371869f5c5925136358d092c0a8b6caca0418766888b8c2d7150490e2",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "lucullus",
+      "books": 1,
+      "latinSha256": "dd03fa0eec18fdffa7a08e99345894aab96b4da58b2b82075985227173e7ddb9",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "paradoxa-stoicorum",
+      "books": 7,
+      "latinSha256": "19ae14573dfb9484708fe0cfc4e13369ea4dfe61af3d3e82f37edd64db91e239",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-finibus",
+      "books": 5,
+      "latinSha256": "be8b55148e0aa2f5268dab093d17fcaa3371b82117c06e61ae26325d0c5f3181",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "tusculanae-disputationes",
+      "books": 5,
+      "latinSha256": "bc57d6d4913fbb41647c5c287952d6d04b85491391482869076433a24362d26b",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-natura-deorum",
+      "books": 3,
+      "latinSha256": "239a6997631c390635763e6081db6b527903978d7ff6150672ca1d61cb7bc073",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-senectute",
+      "books": 1,
+      "latinSha256": "960548c92afce9957fbfa47d1b8ed52f3a640a43071e15ad1f48bfd75f412ee8",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "41f0c2d1f2274d6d5eddd48dd3e273f5b26af1ccc9473c5a6deae2ebeb07e74d",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-amicitia",
+      "books": 1,
+      "latinSha256": "aec9ef4463ce2b7e7991e87a4aecd64e962733643064d730d0f985c3a275e8b7",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "efcd86cc704552f1d96d7ff5e02389f88aaf43d9e0565bdd51b3eb0468395e01",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-divinatione",
+      "books": 2,
+      "latinSha256": "7db6a91c30efbfc11fdbc75d461ecc39914943060d2ede8212fb581f68dd2879",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "ce085de1fc070448e3f3622264670fa7ce2a37a19f160b2d7ad56bfb91af1808",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-fato",
+      "books": 1,
+      "latinSha256": "67bcdb758445a3dd51a270943f0b2a4e6dac8ca2f9cba90787f4cc15e75673d1",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "timaeus",
+      "books": 1,
+      "latinSha256": "c3f6526575eae497297c9a81c54856cd12e50fcffcdf3c77a8740a9d581336c9",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-inventione",
+      "books": 2,
+      "latinSha256": "4b63a9cf4f83eb26ab29d07a920aa9bcf93792dcb478ee452dd9de8d2add57f7",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-oratore",
+      "books": 3,
+      "latinSha256": "9684fd6d8798238ee728ead1225d2b6f9fb3de6919cc8348341a54067867fe2e",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "partitiones-oratoriae",
+      "books": 1,
+      "latinSha256": "ad3f146015d72ccb887362716137048ca3c7f5153bc7933cb84060bf1e513a52",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "brutus",
+      "books": 1,
+      "latinSha256": "c5434bf055f9a8bc76c25b4ef85a371cdc870518ab49143a8f78304cfabe3725",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "orator",
+      "books": 1,
+      "latinSha256": "cedd48187d9feccd61e9c40e3f61539b56382bd8bd18b2a94976f3c8a905722e",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-optimo-genere-oratorum",
+      "books": 1,
+      "latinSha256": "e4a358172393da7cba76f34500544d1281b210e0af5ca6e89c3a8d45cbe50cd8",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "topica",
+      "books": 1,
+      "latinSha256": "b1e0104664ad7259068e1c006c8f6f6c9aef4c30b035962db878cf57172de2a5",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-quinctio",
+      "books": 1,
+      "latinSha256": "de2c19dd6b8cd44a4149537213e051f297720f30a6ef445394d92f0b1e963630",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "00701a802bd1ead9f4e42a83614fa71a173381260b09d617510deebf27c3201b",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-roscio-amerino",
+      "books": 1,
+      "latinSha256": "5b4904e91f6df83f862851b2508ac02c93a66bd605a1170ef0fe500d6c5dde4c",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "35e7700b5ad13d1bd3a20c9345f11bd4a131d61bfd05f49264afae8b4440de95",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-roscio-comoedo",
+      "books": 1,
+      "latinSha256": "587f20417f4ff907e82b972d148765674adf5c956f1e5508ea7bb480e8978fa0",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "68b9d7c2e8a99f448a90fe35d3340899edadc83c26f65ffb35b4e990a9fd0cd8",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-tullio",
+      "books": 1,
+      "latinSha256": "e2957e9b48df9978e4e77100bb151a64f999dc6c68e44ba4bbf05543b073733d",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "36544f318a3b1da0382f38188f4bcf78482f74b86163546a639f9675281ff69e",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "divinatio-in-caecilium",
+      "books": 1,
+      "latinSha256": "1f82f0e169e2710eae826a6c543edbd95c416556dd2fde764674ff3dc386d0ed",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "35c70a82c281f06e9d5f5327cf533ce9779845bc27365993471690e2bfdcd68b",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "in-verrem",
+      "books": 6,
+      "latinSha256": "fcf6691b575e9eca37a4ba40c20d7fc03ed86a008aa164f70be12267d031e470",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "cf2aab94caf091541fc62b3ae8d886bddecb8e4e84e8e8da5ce4a1f7b9986e8b",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-fonteio",
+      "books": 1,
+      "latinSha256": "428f16d9717e7f0503aee5748ed2a9daa562d7289b162ac0dc02ea0eae304a36",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "6767fb187d7dddbc0c42c18147cdedae17c67917cb08f987c4d65ada037acb1d",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-caecina",
+      "books": 1,
+      "latinSha256": "78c8c47b0701184f67b8604d97d58e636de7da67fe854e061f3fdb4c7c763b07",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "a9c4ad17fd7aa5912255dc48af792383bd2859066238cc1594f393ab68b06ae6",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-imperio-cn-pompei",
+      "books": 1,
+      "latinSha256": "a01eb4f9f78eb06550651fd6145bd029dff6557f19f384b87e286f19e32e59d9",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "0d2c368015969f48da1e4aab19033b857aa1520b6da60ae221445e18097b6055",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-cluentio",
+      "books": 1,
+      "latinSha256": "f096b7e7a676f29b1085f42bf3289f2affec8f2af3c470ca732eb7e9926f0bf6",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "77ea1b32aa306e3af413f4f0aa6bde1a3ea4f9d1322ba944fac674cb7fd5423e",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-lege-agraria",
+      "books": 3,
+      "latinSha256": "c33ed069f70b9ec71fc020c40d262c42dd91d842270282a144f0ae0ce34cb7b4",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "95d0654192a47c1428cde3e30de956d595b72efb2f2067bc83bfcfaf1c0bb347",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-rabirio-perduellionis-reo",
+      "books": 1,
+      "latinSha256": "445a44b87df1a6f9a17e27164be00cf70b57a5e99f43623fecb3bfa255b9ade3",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "be7c1cd44c4c288147b79281802bf35206a64d59259f4dd316517f6183ba4727",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "in-catilinam",
+      "books": 4,
+      "latinSha256": "e72089503913d842b5c80d6e36ea112299a418c1f066d27fb514032e88e45e44",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "b2eb4efd038799e581fec3ebdbfe5ab78f41c1b408c76f1da8ebab9b279df07f",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-murena",
+      "books": 1,
+      "latinSha256": "5fdcfb81cd809a7870d486c42c18495cb3526077f9a0c371e0ad64cecc9641e4",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "edc0a86700bd85585dbf04049ad4c6eade2e925dc4a2a0f2fb3769727f0233c3",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-sulla",
+      "books": 1,
+      "latinSha256": "6b1a46da468155d2ccecd362d43021018094b076e495621352b67d76a93c5984",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "d6efcd44571eb0788db6506aca231a1dfdf93d47a7a6b31cbd263e13b0d73ad7",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-archia",
+      "books": 1,
+      "latinSha256": "4de862d9ec6a4736b9166b7b965881e6bc647ac840607d5c0a1b29167f85d8fb",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "e38e6f7b9ec67716f41cd174b8c60325b25b6fd60391293b1e5fdfd54edef986",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-flacco",
+      "books": 1,
+      "latinSha256": "37a8957e0c106b6e447e40b5c02f1a03c43a5c24d66d3d529feaf7bfec2dc7f7",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "a5dc2b4d7ef72b20ad65710bb8dceb29b6b6e803a331aa205046144728da004f",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "post-reditum-in-senatu",
+      "books": 1,
+      "latinSha256": "a4cc5876e6588a91e1696681089a7e1b06cd92902b7bd01288054778a881cee7",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "8fa1e79238415fe040822369631d9bbc76dda14aa48dff907228736d8673039c",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "post-reditum-ad-quirites",
+      "books": 1,
+      "latinSha256": "8016fec0c7239d1723c092d247d8e1f6d797776ed81c6d44e81ab2b11fa22861",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "7fa34e154fca238d8ebe39991cd06899984362faf622461a5753702b26114d7a",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-domo-sua",
+      "books": 1,
+      "latinSha256": "135c83ae28bcde89f3383fd58283461402b66dfe8e3ff8b6fd848d7fde757a82",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "5229bdfeda904897db4b9f9a2a24c07b489ffdcddc2fa3e4161a11cd9f0468aa",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-haruspicum-responso",
+      "books": 1,
+      "latinSha256": "7f118239949adfdd79ad3470d6e014d967bb2ac1c0f584b792a14d771d73ac07",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "f5342a66a38cbe453b523162267b4f54cbfcb9e53e443d1411cccf1aee19b050",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-sestio",
+      "books": 1,
+      "latinSha256": "f1d78fe464cdc46fed0d96eb064af9bf55d045a25aaa4c54a82d73659184f4e5",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "e86260c26940288d6bd7b811019c5c04ef07b9eb3d62b44359b00f328d24246c",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "in-vatinium",
+      "books": 1,
+      "latinSha256": "a2f7ed142718afbecb26435c8d8bd9ba59fea08ee4dbcdd06b9cde6767e31534",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "a87ec9b10c762f5060ad9d6f9e0a90ecbfbf751c516a19f69b4d14bcf84d33e3",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-caelio",
+      "books": 1,
+      "latinSha256": "a4ec375307810b13a185dd64eb02650220a63bfd86f67764f9407462c1d38ec2",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "2accac35be131069eb614c32edafd6cd0858861c5bd1bad651488dff72a18323",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "de-provinciis-consularibus",
+      "books": 1,
+      "latinSha256": "80a7a5bd96302b6f163419c7defa1482af00e1b7208d9ba8b7f6e12a0b1e45d3",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "6ee4d95be7605958921d878dab676776c7a73450f4c853cf803ea15ecabb6add",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-balbo",
+      "books": 1,
+      "latinSha256": "4b7e2bde236020f5b147cc9b5ca55d34b5e039b1ed239d85baf63f391faaaa27",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "79c1af165847d3951cce092e909e6cba7c4b67418a3dbb66b5e1e9203df80446",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "in-pisonem",
+      "books": 1,
+      "latinSha256": "38000abe8df7f551034a5f7859b1c5cbd2c3ba56dbfbb6871a7faaf55e5a904d",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "2bbd9696cff12e00e5d6f20d31ea2ff87c8f0061b5df29f6767dfcd1b5d3ce0e",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-plancio",
+      "books": 1,
+      "latinSha256": "46a21f6704c160fdda8d93dcd0ebabd39cc2a7616328dbca4ab820311ad6b0cc",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "26a0c471ab44681ae4c3aafde0dbb3d697f55ca25c639d9a727a11428c6d5414",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-scauro",
+      "books": 1,
+      "latinSha256": "163b7d32f64ed930252e70a1d8ecd1035d39496946696c459a031afa096787dd",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "30ef2de00d6761b1330a30b2d3b197b5bf56c81790a131a43bfb69b3cc9af4fa",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-rabirio-postumo",
+      "books": 1,
+      "latinSha256": "fd2c8def0e20451beb1c933400bcff39ff753bc178f852cbddc6804ab80853a2",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "6ec220e7abe3983b532609b873b71492aef3e061bcc16409d6a76994aab3c6e6",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-milone",
+      "books": 1,
+      "latinSha256": "6bf7ef37e597573089109c9f3df002ba9a4ab19bc29f6c0ec5e47396fa8232f5",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "b3dd6e45eaf5793c717601eb58cd7fcf504a6057042ee0b650428585815d422a",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-marcello",
+      "books": 1,
+      "latinSha256": "5f45244dcd3a4f47da5bd7dcd3e3359b33f8ce51ea7e148a759552732f80a5ee",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "3714745ed7dd18e6cba7d81931c7a30b7baeb1b1935594e8df54565084369d2e",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-ligario",
+      "books": 1,
+      "latinSha256": "defc7354bdeeeeedf1d6ee9afbd247ef6df3f60fedb9f0ce7101352ea9c47df2",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "662e5e2d4a497d7006c6af0391598edb8acdf22841ea603ebffb8c8bfc87da65",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-rege-deiotaro",
+      "books": 1,
+      "latinSha256": "979ac67fb40d93b57b13f497cbc3925dcf64a9fee279847afac20b053a093c07",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "bfdf0bdc2583cf230cd249a90ee7f6817c9c2dbc913c9da3ec23b2f4ddda82fa",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "philippicae",
+      "books": 14,
+      "latinSha256": "d24547ababbd3c79026b5c627129e934ce622446d9c0f37bd407315518012d25",
+      "latinLicence": "CC BY-SA 4.0",
+      "englishSha256": "68bd8e5195e13116f0f2f9bd9ea531f288cc228f3ad13b4fd8d8b2cefd3e0b8d",
+      "englishLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ad-familiares",
+      "books": 16,
+      "latinSha256": "33251852bddf629413f7c63100b6c7f82cc56082153d809100cbfb7780578a5d",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ad-atticum",
+      "books": 16,
+      "latinSha256": "084af774aa57c36ea1677e99eb74df640091964c3ef51c3b0a5730ec206b3101",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ad-quintum-fratrem",
+      "books": 3,
+      "latinSha256": "48f1b2b180c6b5289e65835c5e61650b3e6d7c22ea42d73eabeb8239fdde485b",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ad-brutum",
+      "books": 2,
+      "latinSha256": "70e345400cc2af209f4f989f1fd0e450d4fbf7d66b68527a94fdbf2543d563ab",
+      "latinLicence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pro-fonteio-excerpta",
+      "books": 1,
+      "latinSha256": "2e09ab24c9b4bc6d16f509e00e90fdda7f2ed6bc0e5d7380f6f5e15b2715b47a",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "cum-quaestor-lilybaeo",
+      "books": 1,
+      "latinSha256": "4d4957ade8dee2a5136a539e4ecde41243da6ae3b51fa80ac05e54a80eb345c1",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-cornelio",
+      "books": 1,
+      "latinSha256": "a7ac3e048a8b4f03b474825bad66a36b3bd5f3c0b3dec3ef9f69446bf27acffa",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "in-toga-candida",
+      "books": 1,
+      "latinSha256": "c3b4825fdc3ecd7c9c8c2770ee33b3364380668ae2a076ccd8f9d5ab20e20443",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "in-clodium-et-curionem",
+      "books": 1,
+      "latinSha256": "cb1ef26810ba66ea7a4ed661a8284e82f7efca38b7e533d0483c34aed4e7a5ad",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-aere-alieno-milonis",
+      "books": 1,
+      "latinSha256": "d40b13dded06af3eb293a6fd31922f36496ec58fc71b1bbbd3f95f995de1cd61",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-rege-alexandrino",
+      "books": 1,
+      "latinSha256": "1e0f2b958a5ebef1741799ff0178ad054b79573fd8d1508421c5f8c80f80f3bd",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "contra-contionem-metelli",
+      "books": 1,
+      "latinSha256": "fd72990d560a82d3698c32b6d628f48cb97403ba4209d47c171fa00987077824",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-vareno",
+      "books": 1,
+      "latinSha256": "1a778cca7479801436671833a6703302168b992b40f8c20f735a4f82e6a5fa47",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-oppio",
+      "books": 1,
+      "latinSha256": "42c45cac0f48f5c72c75ad68a2f4037d51d97698432713452114bbc1d2f98566",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-manilio",
+      "books": 1,
+      "latinSha256": "5b8423340bc087ad717e2c90487ddf95c9592b9fe3df6b871c96a8347b8ea55a",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-fundanio",
+      "books": 1,
+      "latinSha256": "507e063d93996b9d69c64e31c88c2856d7fbc5f3b9f35bd745bf5039a012ce6f",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-gallio",
+      "books": 1,
+      "latinSha256": "e52609742c877f3ef71e98fb5f49d12603b2dd4a7b0058b822ae9517f57d02c8",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "cum-a-ludis",
+      "books": 1,
+      "latinSha256": "f7c6b214e598efd7a3ab9fe412cf21f1a50e170efd0a471a1dd33fed45b5d180",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "pro-negotiatoribus-achaeis",
+      "books": 1,
+      "latinSha256": "305ffec557e0ae41c2d93c46eeacc7c0c7c46e1c8fa8f59b11ec09bd2a5bc37b",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "commentarii-causarum",
+      "books": 1,
+      "latinSha256": "398e64abefd10ff0016b402eb3c3c3acd0d65f92e2ba193c77a8161af5437df6",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "hortensius",
+      "books": 1,
+      "latinSha256": "d58e92db8dbf1717320265f76c2c11908a4be332ff7f5492508ce057eadbefa1",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "consolatio",
+      "books": 1,
+      "latinSha256": "43d8a75a4cd7f550833ffb78bdb651a7b14794342f1134c51e323e588c451199",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-gloria",
+      "books": 1,
+      "latinSha256": "45196e4e81a3f005aeff2543c012c93da1092dfd3149a2af820114beab1f5f96",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-virtutibus",
+      "books": 1,
+      "latinSha256": "d31ea5ae7d261a98247b2bccc92f156a3a5d58b7eca7f03103eaa0f1b7abddb0",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "oeconomicus",
+      "books": 1,
+      "latinSha256": "5c309b2578eed61a44f072299156ef97e3527ced0b3053f7d9b9b9822c34f38d",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "protagoras",
+      "books": 1,
+      "latinSha256": "ce7d1db3d7da1654ceecfed4201cd4d16d28aca36b17ed198b39b2ab4730bbfc",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-iure-civili",
+      "books": 1,
+      "latinSha256": "f83bafb9a480e2186466a7ac7956b60cebedc7871be7da1a9fb3f3d385be906c",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-auguriis",
+      "books": 1,
+      "latinSha256": "702fc61936271153775e22e0cecd7653b14775b2f25ef2b3938fe7bd676ccc47",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "cato-laudatio",
+      "books": 1,
+      "latinSha256": "ea221f3f15f723db429133793db1b3ce7bb066e30aaf5a97c26a7fe02b04541f",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-consiliis-suis",
+      "books": 1,
+      "latinSha256": "4762fece77468399d15876c5fa3e703576a8315d9cebf092c7f536c88fa317b3",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "epistularum-fragmenta",
+      "books": 1,
+      "latinSha256": "426551e6cdc4211d6f6800a0f856938f23bad3144ad4b17c22c334eda3266c0b",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "aratea",
+      "books": 1,
+      "latinSha256": "d74fcbbd8f7ebef76e33a505ae602b60f9eea945b39f386e04f0f26fb7f5c078",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "de-consulatu-suo",
+      "books": 1,
+      "latinSha256": "24be3dfff71e23e4a1651a6794e36bd4b7f1d655fa93c43c42c94bd2dc0aef1c",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "marius",
+      "books": 1,
+      "latinSha256": "8687681d6c50758791ec5db987eed337394baa3e790216051aac1cefa5cab06e",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "limon",
+      "books": 1,
+      "latinSha256": "e6417c38a070bc802b277735e1fb4769dd13e30d8b6b2124199a533bf5c854c5",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "alcyones",
+      "books": 1,
+      "latinSha256": "b23bab2cb0149d5309691909d45d31a2e2803d55d6c8d092fe80f50a7a51c75d",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "elegia",
+      "books": 1,
+      "latinSha256": "831fdadf3df448ceac6b76ad80ecae008c2870326e0a4e2c6a27d38d9e6a7146",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "epigrammata",
+      "books": 1,
+      "latinSha256": "bd8ccee336b92904b5cb88a3f2ab1a40d4bb2543f18f3a9342d9dfe598fb1383",
+      "latinLicence": "Public domain"
+    },
+    {
+      "id": "fragmenta-incerta",
+      "books": 1,
+      "latinSha256": "f6d4c8657772670c1ce843b443e394a2bfa97b2ac9d19d818bda44bca3ab3503",
+      "latinLicence": "Public domain"
+    }
+  ],
+  "serviceUrl": "",
+  "provenance": [
+    "provenance/NOTICE.md",
+    "provenance/corrections.json",
+    "provenance/coverage.json",
+    "provenance/source-snapshot.json"
+  ]
+}

@@ -1,0 +1,2274 @@
+{
+  "author": "Cicero",
+  "works": [
+    {
+      "title": "De officiis",
+      "english": "On Duties",
+      "edition": "Cicero, De Officiis, ed. and trans. Walter Miller, Loeb Classical Library 30 (1913; reprint 1928)",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "8f7e255c2eecc0f6a03765d4f7c4b768139e7f8282893f69c2c259f8a1a2785f",
+        "urn": "urn:cts:latinLit:phi0474.phi055.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "Reading text is extracted from the pinned Perseus TEI witnesses. XML <note> content is stored as section notes; whitespace is normalized. Perseus <del> content is visibly marked [del:…], and <gap reason=\"…\"/> is marked [gap …]. In Book II, 25 transcription slips of the digital files (23 Latin, 2 English) are put right to the wording of the printed edition, each inside ⟨ ⟩ and explained in the section’s notes. Printed orthography, punctuation, section labels, and source readings are otherwise retained; no conjecture or alternate reading replaces the reading text, and no editions are silently blended. Suspected slips in Books I and III are named in the notes and left as the source has them."
+    },
+    {
+      "title": "De re publica",
+      "english": "On the Commonwealth",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1889",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi043/phi0474.phi043.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "6313a1a5c65f168522e84f30fe6852ce0734f8e2ada5428a515f31e17b747946",
+        "urn": "urn:cts:latinLit:phi0474.phi043.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "Survives in part: the palimpsest with large losses, the Dream of Scipio, and quotations. Losses are marked where the edition marks them."
+    },
+    {
+      "title": "De legibus",
+      "english": "On the Laws",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1915",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan delegibuslibr00cice",
+        "url": "https://archive.org/details/delegibuslibr00cice",
+        "file": "gather/de-legibus/candidate-de-legibus.json",
+        "commit": "none",
+        "sha256": "d9e32470104cf23f0500be03363bafc8346021cb073eb39417afd15c8a44ddb1",
+        "urn": "urn:cts:latinLit:phi0474.phi044.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages: machine reading of the scan, then every page read against its image. Wording and spelling are those of the print, its misprints included. Dots in the print are shown as [gap …] and square brackets as [del:…]; the scanned volume has no key to its signs, so this follows the usual convention. One word at 2.22 cannot be read on the scan and is shown as a gap. Words printed in italics are kept as notes of the section. The editor’s summaries and the fragments are left out. A section that a chapter begins inside stands whole under that chapter. White space is normalized.",
+      "state": "Survives in part: three books, with losses inside them. Transcribed for this reader from the scanned print, because the source collection has no text of it."
+    },
+    {
+      "title": "Academici libri",
+      "english": "Academic Books",
+      "edition": "Ed. Otto Plasberg. Teubner, 1922",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi045/phi0474.phi045.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "ddca2f0371869f5c5925136358d092c0a8b6caca0418766888b8c2d7150490e2",
+        "urn": "urn:cts:latinLit:phi0474.phi045.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "Survives in part: most of one book of the revised version and quotations from the others."
+    },
+    {
+      "title": "Lucullus",
+      "english": "Lucullus",
+      "edition": "Ed. Otto Plasberg. Teubner, 1922",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi046/phi0474.phi046.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "dd03fa0eec18fdffa7a08e99345894aab96b4da58b2b82075985227173e7ddb9",
+        "urn": "urn:cts:latinLit:phi0474.phi046.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "The second book of the first version of the Academica; the first, the Catulus, is lost."
+    },
+    {
+      "title": "Paradoxa Stoicorum",
+      "english": "Stoic Paradoxes",
+      "edition": "Ed. Johann Georg Baiter and Carl Ludwig Kayser. Tauchnitz, 1864",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi047/phi0474.phi047.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "19ae14573dfb9484708fe0cfc4e13369ea4dfe61af3d3e82f37edd64db91e239",
+        "urn": "urn:cts:latinLit:phi0474.phi047.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "De finibus bonorum et malorum",
+      "english": "On the Ends of Good and Evil",
+      "edition": "Ed. Theodor Schiche. Teubner, 1915",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi048/phi0474.phi048.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "be8b55148e0aa2f5268dab093d17fcaa3371b82117c06e61ae26325d0c5f3181",
+        "urn": "urn:cts:latinLit:phi0474.phi048.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Tusculanae disputationes",
+      "english": "Tusculan Disputations",
+      "edition": "Ed. Max Pohlenz. Teubner, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "bc57d6d4913fbb41647c5c287952d6d04b85491391482869076433a24362d26b",
+        "urn": "urn:cts:latinLit:phi0474.phi049.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "De natura deorum",
+      "english": "On the Nature of the Gods",
+      "edition": "Ed. Otto Plasberg. Teubner, 1917",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi050/phi0474.phi050.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "239a6997631c390635763e6081db6b527903978d7ff6150672ca1d61cb7bc073",
+        "urn": "urn:cts:latinLit:phi0474.phi050.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "Part of Book III is lost."
+    },
+    {
+      "title": "Cato Maior de senectute",
+      "english": "On Old Age",
+      "edition": "Ed. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "960548c92afce9957fbfa47d1b8ed52f3a640a43071e15ad1f48bfd75f412ee8",
+        "urn": "urn:cts:latinLit:phi0474.phi051.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi051/phi0474.phi051.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "41f0c2d1f2274d6d5eddd48dd3e273f5b26af1ccc9473c5a6deae2ebeb07e74d",
+          "urn": "urn:cts:latinLit:phi0474.phi051.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Laelius de amicitia",
+      "english": "On Friendship",
+      "edition": "Ed. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "aec9ef4463ce2b7e7991e87a4aecd64e962733643064d730d0f985c3a275e8b7",
+        "urn": "urn:cts:latinLit:phi0474.phi052.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi052/phi0474.phi052.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "efcd86cc704552f1d96d7ff5e02389f88aaf43d9e0565bdd51b3eb0468395e01",
+          "urn": "urn:cts:latinLit:phi0474.phi052.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De divinatione",
+      "english": "On Divination",
+      "edition": "Ed. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi053/phi0474.phi053.perseus-lat4.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "7db6a91c30efbfc11fdbc75d461ecc39914943060d2ede8212fb581f68dd2879",
+        "urn": "urn:cts:latinLit:phi0474.phi053.perseus-lat4"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi053/phi0474.phi053.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "ce085de1fc070448e3f3622264670fa7ce2a37a19f160b2d7ad56bfb91af1808",
+          "urn": "urn:cts:latinLit:phi0474.phi053.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De fato",
+      "english": "On Fate",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1915",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi054/phi0474.phi054.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "67bcdb758445a3dd51a270943f0b2a4e6dac8ca2f9cba90787f4cc15e75673d1",
+        "urn": "urn:cts:latinLit:phi0474.phi054.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "Survives in part: the beginning, the end and a stretch within are lost."
+    },
+    {
+      "title": "Timaeus",
+      "english": "Timaeus (translated from Plato)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi072/phi0474.phi072.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "c3f6526575eae497297c9a81c54856cd12e50fcffcdf3c77a8740a9d581336c9",
+        "urn": "urn:cts:latinLit:phi0474.phi072.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "Survives in part: Cicero's version of a portion of Plato's dialogue."
+    },
+    {
+      "title": "De inventione",
+      "english": "On Invention",
+      "edition": "Ed. Eduard Stroebel. Teubner, 1915",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi036/phi0474.phi036.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "4b63a9cf4f83eb26ab29d07a920aa9bcf93792dcb478ee452dd9de8d2add57f7",
+        "urn": "urn:cts:latinLit:phi0474.phi036.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "De oratore",
+      "english": "On the Orator",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi037/phi0474.phi037.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "9684fd6d8798238ee728ead1225d2b6f9fb3de6919cc8348341a54067867fe2e",
+        "urn": "urn:cts:latinLit:phi0474.phi037.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Partitiones oratoriae",
+      "english": "The Divisions of Oratory",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi038/phi0474.phi038.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "ad3f146015d72ccb887362716137048ca3c7f5153bc7933cb84060bf1e513a52",
+        "urn": "urn:cts:latinLit:phi0474.phi038.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Brutus",
+      "english": "Brutus",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi039/phi0474.phi039.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "c5434bf055f9a8bc76c25b4ef85a371cdc870518ab49143a8f78304cfabe3725",
+        "urn": "urn:cts:latinLit:phi0474.phi039.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Orator",
+      "english": "The Orator",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi040/phi0474.phi040.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "cedd48187d9feccd61e9c40e3f61539b56382bd8bd18b2a94976f3c8a905722e",
+        "urn": "urn:cts:latinLit:phi0474.phi040.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "De optimo genere oratorum",
+      "english": "On the Best Kind of Orators",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi041/phi0474.phi041.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "e4a358172393da7cba76f34500544d1281b210e0af5ca6e89c3a8d45cbe50cd8",
+        "urn": "urn:cts:latinLit:phi0474.phi041.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Topica",
+      "english": "Topics",
+      "edition": "Ed. Augustus Samuel Wilkins. Clarendon Press, 1902",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi042/phi0474.phi042.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "b1e0104664ad7259068e1c006c8f6f6c9aef4c30b035962db878cf57172de2a5",
+        "urn": "urn:cts:latinLit:phi0474.phi042.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Pro P. Quinctio",
+      "english": "For Publius Quinctius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi001/phi0474.phi001.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "de2c19dd6b8cd44a4149537213e051f297720f30a6ef445394d92f0b1e963630",
+        "urn": "urn:cts:latinLit:phi0474.phi001.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi001/phi0474.phi001.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "00701a802bd1ead9f4e42a83614fa71a173381260b09d617510deebf27c3201b",
+          "urn": "urn:cts:latinLit:phi0474.phi001.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro Sex. Roscio Amerino",
+      "english": "For Sextus Roscius of Ameria",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi002/phi0474.phi002.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "5b4904e91f6df83f862851b2508ac02c93a66bd605a1170ef0fe500d6c5dde4c",
+        "urn": "urn:cts:latinLit:phi0474.phi002.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi002/phi0474.phi002.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "35e7700b5ad13d1bd3a20c9345f11bd4a131d61bfd05f49264afae8b4440de95",
+          "urn": "urn:cts:latinLit:phi0474.phi002.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro Q. Roscio comoedo",
+      "english": "For Quintus Roscius the Comic Actor",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi003/phi0474.phi003.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "587f20417f4ff907e82b972d148765674adf5c956f1e5508ea7bb480e8978fa0",
+        "urn": "urn:cts:latinLit:phi0474.phi003.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi003/phi0474.phi003.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "68b9d7c2e8a99f448a90fe35d3340899edadc83c26f65ffb35b4e990a9fd0cd8",
+          "urn": "urn:cts:latinLit:phi0474.phi003.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "The beginning and the end are lost."
+    },
+    {
+      "title": "Pro M. Tullio",
+      "english": "For Marcus Tullius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi006/phi0474.phi006.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "e2957e9b48df9978e4e77100bb151a64f999dc6c68e44ba4bbf05543b073733d",
+        "urn": "urn:cts:latinLit:phi0474.phi006.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi006/phi0474.phi006.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "36544f318a3b1da0382f38188f4bcf78482f74b86163546a639f9675281ff69e",
+          "urn": "urn:cts:latinLit:phi0474.phi006.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "Survives in fragments of palimpsests."
+    },
+    {
+      "title": "Divinatio in Q. Caecilium",
+      "english": "Against Quintus Caecilius",
+      "edition": "Ed. William Peterson. Clarendon, 1917",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi004/phi0474.phi004.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "1f82f0e169e2710eae826a6c543edbd95c416556dd2fde764674ff3dc386d0ed",
+        "urn": "urn:cts:latinLit:phi0474.phi004.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi004/phi0474.phi004.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "35c70a82c281f06e9d5f5327cf533ce9779845bc27365993471690e2bfdcd68b",
+          "urn": "urn:cts:latinLit:phi0474.phi004.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "In C. Verrem",
+      "english": "Against Verres",
+      "edition": "Ed. William Peterson. Clarendon, 1917",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi005/phi0474.phi005.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "fcf6691b575e9eca37a4ba40c20d7fc03ed86a008aa164f70be12267d031e470",
+        "urn": "urn:cts:latinLit:phi0474.phi005.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi005/phi0474.phi005.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "cf2aab94caf091541fc62b3ae8d886bddecb8e4e84e8e8da5ce4a1f7b9986e8b",
+          "urn": "urn:cts:latinLit:phi0474.phi005.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro M. Fonteio",
+      "english": "For Marcus Fonteius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi007/phi0474.phi007.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "428f16d9717e7f0503aee5748ed2a9daa562d7289b162ac0dc02ea0eae304a36",
+        "urn": "urn:cts:latinLit:phi0474.phi007.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi007/phi0474.phi007.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "6767fb187d7dddbc0c42c18147cdedae17c67917cb08f987c4d65ada037acb1d",
+          "urn": "urn:cts:latinLit:phi0474.phi007.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "Survives in part. Nine excerpts from another manuscript stand in the group of fragments."
+    },
+    {
+      "title": "Pro A. Caecina",
+      "english": "For Aulus Caecina",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi008/phi0474.phi008.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "78c8c47b0701184f67b8604d97d58e636de7da67fe854e061f3fdb4c7c763b07",
+        "urn": "urn:cts:latinLit:phi0474.phi008.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi008/phi0474.phi008.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "a9c4ad17fd7aa5912255dc48af792383bd2859066238cc1594f393ab68b06ae6",
+          "urn": "urn:cts:latinLit:phi0474.phi008.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De imperio Cn. Pompei",
+      "english": "On the Command of Gnaeus Pompeius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi009/phi0474.phi009.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "a01eb4f9f78eb06550651fd6145bd029dff6557f19f384b87e286f19e32e59d9",
+        "urn": "urn:cts:latinLit:phi0474.phi009.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi009/phi0474.phi009.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "0d2c368015969f48da1e4aab19033b857aa1520b6da60ae221445e18097b6055",
+          "urn": "urn:cts:latinLit:phi0474.phi009.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro A. Cluentio",
+      "english": "For Aulus Cluentius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi010/phi0474.phi010.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "f096b7e7a676f29b1085f42bf3289f2affec8f2af3c470ca732eb7e9926f0bf6",
+        "urn": "urn:cts:latinLit:phi0474.phi010.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi010/phi0474.phi010.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "77ea1b32aa306e3af413f4f0aa6bde1a3ea4f9d1322ba944fac674cb7fd5423e",
+          "urn": "urn:cts:latinLit:phi0474.phi010.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De lege agraria",
+      "english": "On the Agrarian Law",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi011/phi0474.phi011.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "c33ed069f70b9ec71fc020c40d262c42dd91d842270282a144f0ae0ce34cb7b4",
+        "urn": "urn:cts:latinLit:phi0474.phi011.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi011/phi0474.phi011.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "95d0654192a47c1428cde3e30de956d595b72efb2f2067bc83bfcfaf1c0bb347",
+          "urn": "urn:cts:latinLit:phi0474.phi011.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "The beginning of the first speech is lost."
+    },
+    {
+      "title": "Pro C. Rabirio perduellionis reo",
+      "english": "For Gaius Rabirius, on a Charge of Treason",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi012/phi0474.phi012.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "445a44b87df1a6f9a17e27164be00cf70b57a5e99f43623fecb3bfa255b9ade3",
+        "urn": "urn:cts:latinLit:phi0474.phi012.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi012/phi0474.phi012.perseus-eng3.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "be7c1cd44c4c288147b79281802bf35206a64d59259f4dd316517f6183ba4727",
+          "urn": "urn:cts:latinLit:phi0474.phi012.perseus-eng3",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "Survives in part."
+    },
+    {
+      "title": "In L. Catilinam",
+      "english": "Against Catiline",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi013/phi0474.phi013.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "e72089503913d842b5c80d6e36ea112299a418c1f066d27fb514032e88e45e44",
+        "urn": "urn:cts:latinLit:phi0474.phi013.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi013/phi0474.phi013.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "b2eb4efd038799e581fec3ebdbfe5ab78f41c1b408c76f1da8ebab9b279df07f",
+          "urn": "urn:cts:latinLit:phi0474.phi013.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro L. Murena",
+      "english": "For Lucius Murena",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi014/phi0474.phi014.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "5fdcfb81cd809a7870d486c42c18495cb3526077f9a0c371e0ad64cecc9641e4",
+        "urn": "urn:cts:latinLit:phi0474.phi014.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi014/phi0474.phi014.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "edc0a86700bd85585dbf04049ad4c6eade2e925dc4a2a0f2fb3769727f0233c3",
+          "urn": "urn:cts:latinLit:phi0474.phi014.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro P. Sulla",
+      "english": "For Publius Sulla",
+      "edition": "Ed. Albert Curtis Clark. e Typographeo Clarendoniano, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi015/phi0474.phi015.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "6b1a46da468155d2ccecd362d43021018094b076e495621352b67d76a93c5984",
+        "urn": "urn:cts:latinLit:phi0474.phi015.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi015/phi0474.phi015.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "d6efcd44571eb0788db6506aca231a1dfdf93d47a7a6b31cbd263e13b0d73ad7",
+          "urn": "urn:cts:latinLit:phi0474.phi015.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro Archia poeta",
+      "english": "For Archias the Poet",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi016/phi0474.phi016.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "4de862d9ec6a4736b9166b7b965881e6bc647ac840607d5c0a1b29167f85d8fb",
+        "urn": "urn:cts:latinLit:phi0474.phi016.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi016/phi0474.phi016.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "e38e6f7b9ec67716f41cd174b8c60325b25b6fd60391293b1e5fdfd54edef986",
+          "urn": "urn:cts:latinLit:phi0474.phi016.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro L. Flacco",
+      "english": "For Lucius Flaccus",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi017/phi0474.phi017.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "37a8957e0c106b6e447e40b5c02f1a03c43a5c24d66d3d529feaf7bfec2dc7f7",
+        "urn": "urn:cts:latinLit:phi0474.phi017.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi017/phi0474.phi017.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "a5dc2b4d7ef72b20ad65710bb8dceb29b6b6e803a331aa205046144728da004f",
+          "urn": "urn:cts:latinLit:phi0474.phi017.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "Survives in part."
+    },
+    {
+      "title": "Post reditum in senatu",
+      "english": "To the Senate after his Return",
+      "edition": "Ed. William Peterson. Clarendon, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi019/phi0474.phi019.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "a4cc5876e6588a91e1696681089a7e1b06cd92902b7bd01288054778a881cee7",
+        "urn": "urn:cts:latinLit:phi0474.phi019.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi019/phi0474.phi019.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "8fa1e79238415fe040822369631d9bbc76dda14aa48dff907228736d8673039c",
+          "urn": "urn:cts:latinLit:phi0474.phi019.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Post reditum ad Quirites",
+      "english": "To the People after his Return",
+      "edition": "Ed. William Peterson. Clarendon, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi018/phi0474.phi018.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "8016fec0c7239d1723c092d247d8e1f6d797776ed81c6d44e81ab2b11fa22861",
+        "urn": "urn:cts:latinLit:phi0474.phi018.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi018/phi0474.phi018.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "7fa34e154fca238d8ebe39991cd06899984362faf622461a5753702b26114d7a",
+          "urn": "urn:cts:latinLit:phi0474.phi018.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De domo sua",
+      "english": "On his House",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi020/phi0474.phi020.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "135c83ae28bcde89f3383fd58283461402b66dfe8e3ff8b6fd848d7fde757a82",
+        "urn": "urn:cts:latinLit:phi0474.phi020.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi020/phi0474.phi020.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "5229bdfeda904897db4b9f9a2a24c07b489ffdcddc2fa3e4161a11cd9f0468aa",
+          "urn": "urn:cts:latinLit:phi0474.phi020.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De haruspicum responso",
+      "english": "On the Response of the Soothsayers",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi021/phi0474.phi021.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "7f118239949adfdd79ad3470d6e014d967bb2ac1c0f584b792a14d771d73ac07",
+        "urn": "urn:cts:latinLit:phi0474.phi021.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi021/phi0474.phi021.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "f5342a66a38cbe453b523162267b4f54cbfcb9e53e443d1411cccf1aee19b050",
+          "urn": "urn:cts:latinLit:phi0474.phi021.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro P. Sestio",
+      "english": "For Publius Sestius",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi022/phi0474.phi022.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "f1d78fe464cdc46fed0d96eb064af9bf55d045a25aaa4c54a82d73659184f4e5",
+        "urn": "urn:cts:latinLit:phi0474.phi022.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi022/phi0474.phi022.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "e86260c26940288d6bd7b811019c5c04ef07b9eb3d62b44359b00f328d24246c",
+          "urn": "urn:cts:latinLit:phi0474.phi022.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "In P. Vatinium",
+      "english": "Against Publius Vatinius",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi023/phi0474.phi023.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "a2f7ed142718afbecb26435c8d8bd9ba59fea08ee4dbcdd06b9cde6767e31534",
+        "urn": "urn:cts:latinLit:phi0474.phi023.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi023/phi0474.phi023.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "a87ec9b10c762f5060ad9d6f9e0a90ecbfbf751c516a19f69b4d14bcf84d33e3",
+          "urn": "urn:cts:latinLit:phi0474.phi023.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro M. Caelio",
+      "english": "For Marcus Caelius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon, 1908",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi024/phi0474.phi024.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "a4ec375307810b13a185dd64eb02650220a63bfd86f67764f9407462c1d38ec2",
+        "urn": "urn:cts:latinLit:phi0474.phi024.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi024/phi0474.phi024.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "2accac35be131069eb614c32edafd6cd0858861c5bd1bad651488dff72a18323",
+          "urn": "urn:cts:latinLit:phi0474.phi024.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "De provinciis consularibus",
+      "english": "On the Consular Provinces",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi025/phi0474.phi025.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "80a7a5bd96302b6f163419c7defa1482af00e1b7208d9ba8b7f6e12a0b1e45d3",
+        "urn": "urn:cts:latinLit:phi0474.phi025.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi025/phi0474.phi025.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "6ee4d95be7605958921d878dab676776c7a73450f4c853cf803ea15ecabb6add",
+          "urn": "urn:cts:latinLit:phi0474.phi025.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro L. Balbo",
+      "english": "For Lucius Balbus",
+      "edition": "Ed. William Peterson. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi026/phi0474.phi026.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "4b7e2bde236020f5b147cc9b5ca55d34b5e039b1ed239d85baf63f391faaaa27",
+        "urn": "urn:cts:latinLit:phi0474.phi026.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi026/phi0474.phi026.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "79c1af165847d3951cce092e909e6cba7c4b67418a3dbb66b5e1e9203df80446",
+          "urn": "urn:cts:latinLit:phi0474.phi026.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "In L. Pisonem",
+      "english": "Against Lucius Piso",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi027/phi0474.phi027.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "38000abe8df7f551034a5f7859b1c5cbd2c3ba56dbfbb6871a7faaf55e5a904d",
+        "urn": "urn:cts:latinLit:phi0474.phi027.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi027/phi0474.phi027.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "2bbd9696cff12e00e5d6f20d31ea2ff87c8f0061b5df29f6767dfcd1b5d3ce0e",
+          "urn": "urn:cts:latinLit:phi0474.phi027.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "The beginning survives only in fragments."
+    },
+    {
+      "title": "Pro Cn. Plancio",
+      "english": "For Gnaeus Plancius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi028/phi0474.phi028.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "46a21f6704c160fdda8d93dcd0ebabd39cc2a7616328dbca4ab820311ad6b0cc",
+        "urn": "urn:cts:latinLit:phi0474.phi028.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi028/phi0474.phi028.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "26a0c471ab44681ae4c3aafde0dbb3d697f55ca25c639d9a727a11428c6d5414",
+          "urn": "urn:cts:latinLit:phi0474.phi028.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro M. Scauro",
+      "english": "For Marcus Scaurus",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1911",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi029/phi0474.phi029.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "163b7d32f64ed930252e70a1d8ecd1035d39496946696c459a031afa096787dd",
+        "urn": "urn:cts:latinLit:phi0474.phi029.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi029/phi0474.phi029.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "30ef2de00d6761b1330a30b2d3b197b5bf56c81790a131a43bfb69b3cc9af4fa",
+          "urn": "urn:cts:latinLit:phi0474.phi029.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "state": "Survives in fragments of palimpsests and quotations."
+    },
+    {
+      "title": "Pro C. Rabirio Postumo",
+      "english": "For Gaius Rabirius Postumus",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1909",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi030/phi0474.phi030.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "fd2c8def0e20451beb1c933400bcff39ff753bc178f852cbddc6804ab80853a2",
+        "urn": "urn:cts:latinLit:phi0474.phi030.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi030/phi0474.phi030.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "6ec220e7abe3983b532609b873b71492aef3e061bcc16409d6a76994aab3c6e6",
+          "urn": "urn:cts:latinLit:phi0474.phi030.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro T. Milone",
+      "english": "For Titus Milo",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1901, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi031/phi0474.phi031.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "6bf7ef37e597573089109c9f3df002ba9a4ab19bc29f6c0ec5e47396fa8232f5",
+        "urn": "urn:cts:latinLit:phi0474.phi031.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi031/phi0474.phi031.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "b3dd6e45eaf5793c717601eb58cd7fcf504a6057042ee0b650428585815d422a",
+          "urn": "urn:cts:latinLit:phi0474.phi031.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro M. Marcello",
+      "english": "For Marcus Marcellus",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1901, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi032/phi0474.phi032.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "5f45244dcd3a4f47da5bd7dcd3e3359b33f8ce51ea7e148a759552732f80a5ee",
+        "urn": "urn:cts:latinLit:phi0474.phi032.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi032/phi0474.phi032.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "3714745ed7dd18e6cba7d81931c7a30b7baeb1b1935594e8df54565084369d2e",
+          "urn": "urn:cts:latinLit:phi0474.phi032.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro Q. Ligario",
+      "english": "For Quintus Ligarius",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1901, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi033/phi0474.phi033.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "defc7354bdeeeeedf1d6ee9afbd247ef6df3f60fedb9f0ce7101352ea9c47df2",
+        "urn": "urn:cts:latinLit:phi0474.phi033.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi033/phi0474.phi033.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "662e5e2d4a497d7006c6af0391598edb8acdf22841ea603ebffb8c8bfc87da65",
+          "urn": "urn:cts:latinLit:phi0474.phi033.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Pro rege Deiotaro",
+      "english": "For King Deiotarus",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1901, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi034/phi0474.phi034.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "979ac67fb40d93b57b13f497cbc3925dcf64a9fee279847afac20b053a093c07",
+        "urn": "urn:cts:latinLit:phi0474.phi034.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi034/phi0474.phi034.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "bfdf0bdc2583cf230cd249a90ee7f6817c9c2dbc913c9da3ec23b2f4ddda82fa",
+          "urn": "urn:cts:latinLit:phi0474.phi034.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Philippicae",
+      "english": "Philippics",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1901, 1918",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi035/phi0474.phi035.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "d24547ababbd3c79026b5c627129e934ce622446d9c0f37bd407315518012d25",
+        "urn": "urn:cts:latinLit:phi0474.phi035.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "witnesses": [
+        {
+          "id": "english",
+          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1853, 1894",
+          "url": "https://github.com/PerseusDL/canonical-latinLit",
+          "file": "sources/canonical-latinLit/data/phi0474/phi035/phi0474.phi035.perseus-eng2.xml",
+          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+          "sha256": "68bd8e5195e13116f0f2f9bd9ea531f288cc228f3ad13b4fd8d8b2cefd3e0b8d",
+          "urn": "urn:cts:latinLit:phi0474.phi035.perseus-eng2",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "title": "Epistulae ad familiares",
+      "english": "Letters to his Friends",
+      "edition": "Ed. Louis Claude Purser. Clarendon Press, 1901",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi056/phi0474.phi056.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "33251852bddf629413f7c63100b6c7f82cc56082153d809100cbfb7780578a5d",
+        "urn": "urn:cts:latinLit:phi0474.phi056.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "The collection holds letters written to Cicero as well as by him: all of Book 8 is by M. Caelius Rufus. The heading of each letter names the writer."
+    },
+    {
+      "title": "Epistulae ad Atticum",
+      "english": "Letters to Atticus",
+      "edition": "Ed. Louis Claude Purser. Clarendon Press, 1903",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi057/phi0474.phi057.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "084af774aa57c36ea1677e99eb74df640091964c3ef51c3b0a5730ec206b3101",
+        "urn": "urn:cts:latinLit:phi0474.phi057.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "A few letters by others stand among Cicero's as enclosures. The heading of each letter names the writer where the edition prints one."
+    },
+    {
+      "title": "Epistulae ad Quintum fratrem",
+      "english": "Letters to his Brother Quintus",
+      "edition": "Ed. Louis Claude Purser. Clarendon Press, 1903",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi058/phi0474.phi058.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "48f1b2b180c6b5289e65835c5e61650b3e6d7c22ea42d73eabeb8239fdde485b",
+        "urn": "urn:cts:latinLit:phi0474.phi058.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+    },
+    {
+      "title": "Epistulae ad M. Brutum",
+      "english": "Letters to Brutus",
+      "edition": "Ed. Louis Claude Purser. Clarendon Press, 1903",
+      "source": {
+        "publisher": "Perseus Digital Library",
+        "repository": "PerseusDL/canonical-latinLit",
+        "url": "https://github.com/PerseusDL/canonical-latinLit",
+        "file": "sources/canonical-latinLit/data/phi0474/phi059/phi0474.phi059.perseus-lat2.xml",
+        "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
+        "sha256": "70e345400cc2af209f4f989f1fd0e450d4fbf7d66b68527a94fdbf2543d563ab",
+        "urn": "urn:cts:latinLit:phi0474.phi059.perseus-lat2"
+      },
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "shareAlike": true,
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "state": "The collection holds letters by Brutus as well as by Cicero. The heading of each letter names the writer. The authorship of 1.16 and 1.17 is disputed."
+    },
+    {
+      "title": "Pro M. Fonteio: excerpta Cusana",
+      "english": "For Fonteius: excerpts in the Cusanus manuscript",
+      "edition": "Ed. Albert Curtis Clark. Clarendon Press, 1911",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan cihm_97981",
+        "url": "https://archive.org/details/cihm_97981/page/n40/mode/2up",
+        "file": "gather/fragments/admitted/pro-fonteio-excerpta.json",
+        "commit": "none",
+        "sha256": "2e09ab24c9b4bc6d16f509e00e90fdda7f2ed6bc0e5d7380f6f5e15b2715b47a",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-fonteio-excerpta.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from a scanned page, read against its image. Wording, spelling and numbers are those of the print.",
+      "state": "Part of a speech that survives in part. Nine short excerpts, known only from a manuscript at Kues, that the edition prints before the fragments of Pro Fonteio. The digital source of the speech leaves them out, so they were transcribed from the print. Their places in the speech are unknown."
+    },
+    {
+      "title": "Cum quaestor Lilybaeo decederet (fragmentum)",
+      "english": "On Leaving Lilybaeum as Quaestor (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n298/mode/2up",
+        "file": "gather/fragments/admitted/cum-quaestor-lilybaeo.json",
+        "commit": "none",
+        "sha256": "4d4957ade8dee2a5136a539e4ecde41243da6ae3b51fa80ac05e54a80eb345c1",
+        "urn": "urn:cts:latinLit:phi0474.frag-cum-quaestor-lilybaeo.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Pro C. Cornelio (fragmenta)",
+      "english": "For Gaius Cornelius (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n308/mode/2up",
+        "file": "gather/fragments/admitted/pro-cornelio.json",
+        "commit": "none",
+        "sha256": "a7ac3e048a8b4f03b474825bad66a36b3bd5f3c0b3dec3ef9f69446bf27acffa",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-cornelio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 79 passages of Cicero’s own words are shown, numbered as in the edition; 3 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "In toga candida (fragmenta)",
+      "english": "Speech as a Candidate (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n327/mode/2up",
+        "file": "gather/fragments/admitted/in-toga-candida.json",
+        "commit": "none",
+        "sha256": "c3b4825fdc3ecd7c9c8c2770ee33b3364380668ae2a076ccd8f9d5ab20e20443",
+        "urn": "urn:cts:latinLit:phi0474.frag-in-toga-candida.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 28 passages of Cicero’s own words are shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "In P. Clodium et C. Curionem (fragmenta)",
+      "english": "Against Clodius and Curio (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n339/mode/2up",
+        "file": "gather/fragments/admitted/in-clodium-et-curionem.json",
+        "commit": "none",
+        "sha256": "cb1ef26810ba66ea7a4ed661a8284e82f7efca38b7e533d0483c34aed4e7a5ad",
+        "urn": "urn:cts:latinLit:phi0474.frag-in-clodium-et-curionem.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 29 passages of Cicero’s own words are shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "Interrogatio de aere alieno Milonis (fragmenta)",
+      "english": "On Milo’s Debts (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n344/mode/2up",
+        "file": "gather/fragments/admitted/de-aere-alieno-milonis.json",
+        "commit": "none",
+        "sha256": "d40b13dded06af3eb293a6fd31922f36496ec58fc71b1bbbd3f95f995de1cd61",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-aere-alieno-milonis.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 24 passages of Cicero’s own words are shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "De rege Alexandrino (fragmenta)",
+      "english": "On the King of Alexandria (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n349/mode/2up",
+        "file": "gather/fragments/admitted/de-rege-alexandrino.json",
+        "commit": "none",
+        "sha256": "1e0f2b958a5ebef1741799ff0178ad054b79573fd8d1508421c5f8c80f80f3bd",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-rege-alexandrino.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 10 passages of Cicero’s own words are shown, numbered as in the edition; 3 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Contra contionem Q. Metelli (fragmenta)",
+      "english": "Against the Speech of Metellus (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n336/mode/2up",
+        "file": "gather/fragments/admitted/contra-contionem-metelli.json",
+        "commit": "none",
+        "sha256": "fd72990d560a82d3698c32b6d628f48cb97403ba4209d47c171fa00987077824",
+        "urn": "urn:cts:latinLit:phi0474.frag-contra-contionem-metelli.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 10 passages of Cicero’s own words are shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Pro L. Vareno (fragmenta)",
+      "english": "For Lucius Varenus (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n298/mode/2up",
+        "file": "gather/fragments/admitted/pro-vareno.json",
+        "commit": "none",
+        "sha256": "1a778cca7479801436671833a6703302168b992b40f8c20f735a4f82e6a5fa47",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-vareno.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 9 passages of Cicero’s own words are shown, numbered as in the edition; 8 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Pro P. Oppio (fragmenta)",
+      "english": "For Publius Oppius (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n301/mode/2up",
+        "file": "gather/fragments/admitted/pro-oppio.json",
+        "commit": "none",
+        "sha256": "42c45cac0f48f5c72c75ad68a2f4037d51d97698432713452114bbc1d2f98566",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-oppio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 7 passages of Cicero’s own words are shown, numbered as in the edition; 5 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Pro C. Manilio (fragmentum)",
+      "english": "For Gaius Manilius (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n302/mode/2up",
+        "file": "gather/fragments/admitted/pro-manilio.json",
+        "commit": "none",
+        "sha256": "5b8423340bc087ad717e2c90487ddf95c9592b9fe3df6b871c96a8347b8ea55a",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-manilio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Pro C. Fundanio (fragmenta)",
+      "english": "For Gaius Fundanius (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n302/mode/2up",
+        "file": "gather/fragments/admitted/pro-fundanio.json",
+        "commit": "none",
+        "sha256": "507e063d93996b9d69c64e31c88c2856d7fbc5f3b9f35bd745bf5039a012ce6f",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-fundanio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 3 passages of Cicero’s own words are shown, numbered as in the edition; 4 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Pro Q. Gallio (fragmenta)",
+      "english": "For Quintus Gallius (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n303/mode/2up",
+        "file": "gather/fragments/admitted/pro-gallio.json",
+        "commit": "none",
+        "sha256": "e52609742c877f3ef71e98fb5f49d12603b2dd4a7b0058b822ae9517f57d02c8",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-gallio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 5 passages of Cicero’s own words are shown, numbered as in the edition; 2 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Cum a ludis contionem avocavit (fragmentum)",
+      "english": "On Calling the People from the Games (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n336/mode/2up",
+        "file": "gather/fragments/admitted/cum-a-ludis.json",
+        "commit": "none",
+        "sha256": "f7c6b214e598efd7a3ab9fe412cf21f1a50e170efd0a471a1dd33fed45b5d180",
+        "urn": "urn:cts:latinLit:phi0474.frag-cum-a-ludis.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Pro negotiatoribus Achaeis (fragmentum)",
+      "english": "For the Merchants of Achaea (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n352/mode/2up",
+        "file": "gather/fragments/admitted/pro-negotiatoribus-achaeis.json",
+        "commit": "none",
+        "sha256": "305ffec557e0ae41c2d93c46eeacc7c0c7c46e1c8fa8f59b11ec09bd2a5bc37b",
+        "urn": "urn:cts:latinLit:phi0474.frag-pro-negotiatoribus-achaeis.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Commentarii causarum (fragmenta)",
+      "english": "Notes for Cases (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n358/mode/2up",
+        "file": "gather/fragments/admitted/commentarii-causarum.json",
+        "commit": "none",
+        "sha256": "398e64abefd10ff0016b402eb3c3c3acd0d65f92e2ba193c77a8161af5437df6",
+        "urn": "urn:cts:latinLit:phi0474.frag-commentarii-causarum.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 2 passages of Cicero’s own words are shown, numbered as in the edition; 3 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Hortensius (fragmenta)",
+      "english": "Hortensius (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n381/mode/2up",
+        "file": "gather/fragments/admitted/hortensius.json",
+        "commit": "none",
+        "sha256": "d58e92db8dbf1717320265f76c2c11908a4be332ff7f5492508ce057eadbefa1",
+        "urn": "urn:cts:latinLit:phi0474.frag-hortensius.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 86 passages of Cicero’s own words are shown, numbered as in the edition; 16 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Consolatio (fragmenta)",
+      "english": "Consolation (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n400/mode/2up",
+        "file": "gather/fragments/admitted/consolatio.json",
+        "commit": "none",
+        "sha256": "43d8a75a4cd7f550833ffb78bdb651a7b14794342f1134c51e323e588c451199",
+        "urn": "urn:cts:latinLit:phi0474.frag-consolatio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 8 passages of Cicero’s own words are shown, numbered as in the edition; 9 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "De gloria (fragmenta)",
+      "english": "On Glory (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n398/mode/2up",
+        "file": "gather/fragments/admitted/de-gloria.json",
+        "commit": "none",
+        "sha256": "45196e4e81a3f005aeff2543c012c93da1092dfd3149a2af820114beab1f5f96",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-gloria.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 6 passages of Cicero’s own words are shown, numbered as in the edition; 8 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "De virtutibus (fragmentum)",
+      "english": "On the Virtues (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n407/mode/2up",
+        "file": "gather/fragments/admitted/de-virtutibus.json",
+        "commit": "none",
+        "sha256": "d31ea5ae7d261a98247b2bccc92f156a3a5d58b7eca7f03103eaa0f1b7abddb0",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-virtutibus.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "Oeconomicus (fragmenta)",
+      "english": "The Householder, translated from Xenophon (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n375/mode/2up",
+        "file": "gather/fragments/admitted/oeconomicus.json",
+        "commit": "none",
+        "sha256": "5c309b2578eed61a44f072299156ef97e3527ced0b3053f7d9b9b9822c34f38d",
+        "urn": "urn:cts:latinLit:phi0474.frag-oeconomicus.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 9 passages of Cicero’s own words are shown, numbered as in the edition; 9 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Protagoras (fragmenta)",
+      "english": "Protagoras, translated from Plato (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n377/mode/2up",
+        "file": "gather/fragments/admitted/protagoras.json",
+        "commit": "none",
+        "sha256": "ce7d1db3d7da1654ceecfed4201cd4d16d28aca36b17ed198b39b2ab4730bbfc",
+        "urn": "urn:cts:latinLit:phi0474.frag-protagoras.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 4 passages of Cicero’s own words are shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "De iure civili in artem redigendo (fragmenta)",
+      "english": "On Reducing the Civil Law to a System (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n378/mode/2up",
+        "file": "gather/fragments/admitted/de-iure-civili.json",
+        "commit": "none",
+        "sha256": "f83bafb9a480e2186466a7ac7956b60cebedc7871be7da1a9fb3f3d385be906c",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-iure-civili.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 2 passages of Cicero’s own words are shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "De auguriis (fragmenta)",
+      "english": "On Auguries (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n379/mode/2up",
+        "file": "gather/fragments/admitted/de-auguriis.json",
+        "commit": "none",
+        "sha256": "702fc61936271153775e22e0cecd7653b14775b2f25ef2b3938fe7bd676ccc47",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-auguriis.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 2 passages of Cicero’s own words are shown, numbered as in the edition; 3 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Cato (fragmentum)",
+      "english": "Cato, a Eulogy (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n396/mode/2up",
+        "file": "gather/fragments/admitted/cato-laudatio.json",
+        "commit": "none",
+        "sha256": "ea221f3f15f723db429133793db1b3ce7bb066e30aaf5a97c26a7fe02b04541f",
+        "urn": "urn:cts:latinLit:phi0474.frag-cato-laudatio.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition; 13 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "De consiliis suis (fragmentum)",
+      "english": "On his own Policies (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n406/mode/2up",
+        "file": "gather/fragments/admitted/de-consiliis-suis.json",
+        "commit": "none",
+        "sha256": "4762fece77468399d15876c5fa3e703576a8315d9cebf092c7f536c88fa317b3",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-consiliis-suis.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition; 3 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Epistularum fragmenta",
+      "english": "Lost Letters (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n359/mode/2up",
+        "file": "gather/fragments/admitted/epistularum-fragmenta.json",
+        "commit": "none",
+        "sha256": "426551e6cdc4211d6f6800a0f856938f23bad3144ad4b17c22c334eda3266c0b",
+        "urn": "urn:cts:latinLit:phi0474.frag-epistularum-fragmenta.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 83 passages of Cicero’s own words are shown, numbered as in the edition; 15 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Aratea (fragmenta)",
+      "english": "Aratea, translated from Aratus (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n427/mode/2up",
+        "file": "gather/fragments/admitted/aratea.json",
+        "commit": "none",
+        "sha256": "d74fcbbd8f7ebef76e33a505ae602b60f9eea945b39f386e04f0f26fb7f5c078",
+        "urn": "urn:cts:latinLit:phi0474.frag-aratea.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Survives in part: one long run of verses handed down on its own, and quotations. The edition fills the losses with modern verses by Hugo Grotius, which are left out here. 49 passages of Cicero’s own words are shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "De consulatu suo (fragmenta)",
+      "english": "On his Consulship, a poem (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n465/mode/2up",
+        "file": "gather/fragments/admitted/de-consulatu-suo.json",
+        "commit": "none",
+        "sha256": "24be3dfff71e23e4a1651a6794e36bd4b7f1d655fa93c43c42c94bd2dc0aef1c",
+        "urn": "urn:cts:latinLit:phi0474.frag-de-consulatu-suo.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 8 passages of Cicero’s own words are shown, numbered as in the edition; 14 further entries there only report what he wrote, and are not shown. The order is the editor’s."
+    },
+    {
+      "title": "Marius (fragmenta)",
+      "english": "Marius, a poem (fragments)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n462/mode/2up",
+        "file": "gather/fragments/admitted/marius.json",
+        "commit": "none",
+        "sha256": "8687681d6c50758791ec5db987eed337394baa3e790216051aac1cefa5cab06e",
+        "urn": "urn:cts:latinLit:phi0474.frag-marius.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 4 passages of Cicero’s own words are shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Limon (fragmentum)",
+      "english": "The Meadow, a poem (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n462/mode/2up",
+        "file": "gather/fragments/admitted/limon.json",
+        "commit": "none",
+        "sha256": "e6417c38a070bc802b277735e1fb4769dd13e30d8b6b2124199a533bf5c854c5",
+        "urn": "urn:cts:latinLit:phi0474.frag-limon.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Alcyones (fragmentum)",
+      "english": "Halcyons, a poem (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n461/mode/2up",
+        "file": "gather/fragments/admitted/alcyones.json",
+        "commit": "none",
+        "sha256": "b23bab2cb0149d5309691909d45d31a2e2803d55d6c8d092fe80f50a7a51c75d",
+        "urn": "urn:cts:latinLit:phi0474.frag-alcyones.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Elegia (fragmentum)",
+      "english": "Elegy (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n470/mode/2up",
+        "file": "gather/fragments/admitted/elegia.json",
+        "commit": "none",
+        "sha256": "831fdadf3df448ceac6b76ad80ecae008c2870326e0a4e2c6a27d38d9e6a7146",
+        "urn": "urn:cts:latinLit:phi0474.frag-elegia.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition. The order is the editor’s."
+    },
+    {
+      "title": "Epigrammata (fragmentum)",
+      "english": "Epigrams (fragment)",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n471/mode/2up",
+        "file": "gather/fragments/admitted/epigrammata.json",
+        "commit": "none",
+        "sha256": "bd8ccee336b92904b5cb88a3f2ab1a40d4bb2543f18f3a9342d9dfe598fb1383",
+        "urn": "urn:cts:latinLit:phi0474.frag-epigrammata.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "Lost; only quotations survive. 1 passage of Cicero’s own words is shown, numbered as in the edition; 1 further entry there only reports what he wrote, and is not shown. The order is the editor’s."
+    },
+    {
+      "title": "Fragmenta operum incertorum",
+      "english": "Fragments of unidentified works",
+      "edition": "Ed. Carl Friedrich Wilhelm Müller. Teubner, 1898",
+      "source": {
+        "publisher": "the Internet Archive",
+        "repository": "Orthotext transcription of the Internet Archive scan p3scriptaquaemanse04ciceuoft",
+        "url": "https://archive.org/details/p3scriptaquaemanse04ciceuoft/page/n353/mode/2up",
+        "file": "gather/fragments/admitted/fragmenta-incerta.json",
+        "commit": "none",
+        "sha256": "f6d4c8657772670c1ce843b443e394a2bfa97b2ac9d19d818bda44bca3ab3503",
+        "urn": "urn:cts:latinLit:phi0474.frag-fragmenta-incerta.orthotext-lat1"
+      },
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "shareAlike": false,
+      "changes": "Transcribed for this reader from scanned pages, every page read against its image. Only the words the edition prints as Cicero’s are shown; the author who quotes them stands in the notes, with his own words where they are short. A quotation the quoting author interrupts is marked [gap quotation interrupted]; his “inquit” and the like are taken out and named in a note. Dots in the print are shown as [gap …], square brackets as [del:…]. The numbers are the edition’s, so a number is missing where its entry only reports what Cicero wrote. Wording and spelling are those of the print.",
+      "state": "56 passages that ancient authors quote as Cicero’s without naming a work that can be identified. They are numbered as in the edition. Passages whose quoter does not name Cicero, or that the edition brackets, are not shown."
+    }
+  ],
+  "readerChanges": "The reader divides sections into the sentences its Latin analyser finds; in the editions that begin a sentence in lower case it also divides after a full stop. English stands beside the Latin section by section; it is not a word-for-word alignment.",
+  "facts": [
+    "The reader holds 60 works of Cicero that survive whole or in part, and the fragments of 35 lost works. The text of 59 comes from the pinned Perseus collection. De legibus and the fragments are not in that collection; they were transcribed for this reader from scans of C. F. W. Müller’s printed edition.",
+    "Lost works stand in their own group, “Fragments of lost works”. Each passage there is a quotation by a later author, or by Cicero himself; its notes name who quotes it. Lost works known only from reports are named under “Not in this reader”.",
+    "Works that survive in part are shown as the edition prints them, with losses marked where the edition marks them. The collections of letters hold letters written to Cicero as well as by him.",
+    "English stands beside the speeches and three of the philosophical works. The other works are in Latin only. The English of De officiis and of the letters is left out of this public reader because the terms of its digital files are not settled. A section or letter with no English in the source says so.",
+    "Only De officiis II has been compared with its printed edition closely enough to correct: 23 slips of the digital Latin file, approved one by one, stand inside ⟨ ⟩ with the source’s wording in the notes. Comparison with printed pages has found about 155 more slips, in De officiis I and III and in other works; they are left as the digital files have them until each is approved. That comparison was mostly made by machine reading of scans, so other slips will remain.",
+    "The word list is GoLearn’s, made from William Whitaker’s Words (free for any use), Lewis and Short’s A Latin Dictionary in the edition of the Perseus Digital Library, http://www.perseus.tufts.edu/ (CC BY-SA 4.0; glosses shortened), and names from Wiktionary by way of kaikki.org (CC BY-SA 4.0). Counts of readings come from the Perseus Latin Dependency Treebank (CC BY-SA 3.0 US).",
+    "The analyser and lexicon are GoLearn Latin data. Their readings of a word are candidates, not measured accuracy claims for Cicero.",
+    "[del:…], [add:…] and [gap …] are labels of this reader for what the edition marks as deleted, added or lost. Greek words inside the Latin are shown but cannot be looked up here."
+  ],
+  "files": "The JSON files of this folder are the works as Cicero reads them (each section divided into sentences; the unit numbers are the reader's own and are not citations), shared under the same licence (CC BY-SA 4.0, Public domain)."
+}

@@ -1,0 +1,262 @@
+{
+ "what": "Transcription slips in the pinned Perseus files of De officiis II, put right to the wording of the printed edition they transcribe. Nothing here is a conjecture.",
+ "approval": "Approved by Christian in the session of 2026-12-15 (\"Yes, mark them\"), for these 25 confirmed Book II slips only. Book I is not covered.",
+ "mark": "Each corrected reading stands in ⟨ ⟩ in the text; the source wording is kept here and in the section's own corrections list.",
+ "evidence": "Printed page: Internet Archive deofficiiswithen00ciceuoft (1928 impression), page/<scanImage>. Every row was read on the page image by the lead on 2026-12-15; rows L01–L20, E01 and E02 also by the collation agent.",
+ "rows": [
+  {
+   "id": "L01",
+   "section": "2.1",
+   "language": "lat",
+   "before": "in quo ",
+   "source": "tur",
+   "printed": "tum",
+   "after": " quaeri",
+   "printPage": 168,
+   "scanImage": "n189"
+  },
+  {
+   "id": "L02",
+   "section": "2.1",
+   "language": "lat",
+   "before": "inutile, ",
+   "source": "tur",
+   "printed": "tum",
+   "after": " ex utilibus",
+   "printPage": 168,
+   "scanImage": "n189"
+  },
+  {
+   "id": "L03",
+   "section": "2.17",
+   "language": "lat",
+   "before": "igitur ",
+   "source": "hie",
+   "printed": "hic",
+   "after": " locus",
+   "printPage": 184,
+   "scanImage": "n205"
+  },
+  {
+   "id": "L04",
+   "section": "2.25",
+   "language": "lat",
+   "before": "superiorem ",
+   "source": "ilium",
+   "printed": "illum",
+   "after": " Dionysium",
+   "printPage": 192,
+   "scanImage": "n213"
+  },
+  {
+   "id": "L05",
+   "section": "2.25",
+   "language": "lat",
+   "before": "tamen ad ",
+   "source": "ear",
+   "printed": "eam",
+   "after": " ex epulis",
+   "printPage": 192,
+   "scanImage": "n213"
+  },
+  {
+   "id": "L06",
+   "section": "2.28",
+   "language": "lat",
+   "before": "indignius, ",
+   "source": "lure",
+   "printed": "Iure",
+   "after": " igitur",
+   "printPage": 196,
+   "scanImage": "n217"
+  },
+  {
+   "id": "L07",
+   "section": "2.29",
+   "language": "lat",
+   "before": "quam ",
+   "source": "carl",
+   "printed": "cari",
+   "after": " esse",
+   "printPage": 198,
+   "scanImage": "n219"
+  },
+  {
+   "id": "L08",
+   "section": "2.32",
+   "language": "lat",
+   "before": "enim ",
+   "source": "praetcrea",
+   "printed": "praeterea",
+   "after": " non",
+   "printPage": 200,
+   "scanImage": "n221"
+  },
+  {
+   "id": "L09",
+   "section": "2.38",
+   "language": "lat",
+   "before": "ad ",
+   "source": "gloriarm",
+   "printed": "gloriam",
+   "after": " omnia",
+   "printPage": 206,
+   "scanImage": "n227"
+  },
+  {
+   "id": "L10",
+   "section": "2.42",
+   "language": "lat",
+   "before": "solum ",
+   "source": "necessaries",
+   "printed": "necessarios",
+   "after": ",",
+   "printPage": 210,
+   "scanImage": "n231"
+  },
+  {
+   "id": "L11",
+   "section": "2.43",
+   "language": "lat",
+   "before": "decidunt, ",
+   "source": "nee",
+   "printed": "nec",
+   "after": " simulatum",
+   "printPage": 212,
+   "scanImage": "n233"
+  },
+  {
+   "id": "L12",
+   "section": "2.45",
+   "language": "lat",
+   "before": "quam ob ",
+   "source": "rein pergarnus",
+   "printed": "rem pergamus",
+   "after": " ad ea",
+   "printPage": 214,
+   "scanImage": "n235"
+  },
+  {
+   "id": "L13",
+   "section": "2.52",
+   "language": "lat",
+   "before": "altera ex ",
+   "source": "area",
+   "printed": "arca",
+   "after": ",",
+   "printPage": 222,
+   "scanImage": "n243"
+  },
+  {
+   "id": "L14",
+   "section": "2.60",
+   "language": "lat",
+   "before": "quem ",
+   "source": "nultum",
+   "printed": "multum",
+   "after": " in his",
+   "printPage": 232,
+   "scanImage": "n253"
+  },
+  {
+   "id": "L15",
+   "section": "2.68",
+   "language": "lat",
+   "before": "ceterisque ",
+   "source": "aperis",
+   "printed": "operis",
+   "after": " et officiis",
+   "printPage": 242,
+   "scanImage": "n263"
+  },
+  {
+   "id": "L16",
+   "section": "2.73",
+   "language": "lat",
+   "before": "qui rem ",
+   "source": "baberent",
+   "printed": "haberent",
+   "after": ".",
+   "printPage": 248,
+   "scanImage": "n269"
+  },
+  {
+   "id": "L17",
+   "section": "2.73",
+   "language": "lat",
+   "before": "congregabantur ",
+   "source": "hominess",
+   "printed": "homines",
+   "after": ",",
+   "printPage": 248,
+   "scanImage": "n269"
+  },
+  {
+   "id": "L18",
+   "section": "2.81",
+   "language": "lat",
+   "before": "Sicyonem ",
+   "source": "clandestine",
+   "printed": "clandestino",
+   "after": " introitu",
+   "printPage": 256,
+   "scanImage": "n277"
+  },
+  {
+   "id": "L19",
+   "section": "2.87",
+   "language": "lat",
+   "before": "autem ",
+   "source": "famniliaris",
+   "printed": "familiaris",
+   "after": " quaeri",
+   "printPage": 264,
+   "scanImage": "n285"
+  },
+  {
+   "id": "L20",
+   "section": "2.87",
+   "language": "lat",
+   "before": "abest ",
+   "source": "turpitude",
+   "printed": "turpitudo",
+   "after": ",",
+   "printPage": 264,
+   "scanImage": "n285"
+  },
+  {
+   "id": "U01",
+   "section": "2.9",
+   "language": "lat",
+   "before": "de quo ",
+   "source": "nune",
+   "printed": "nunc",
+   "after": " agimus",
+   "printPage": 176,
+   "scanImage": "n197"
+  },
+  {
+   "id": "U02",
+   "section": "2.24",
+   "language": "lat",
+   "before": "qui vi ",
+   "source": "oppresses",
+   "printed": "oppressos",
+   "after": " imperio",
+   "printPage": 190,
+   "scanImage": "n211"
+  },
+  {
+   "id": "U03",
+   "section": "2.35",
+   "language": "lat",
+   "before": "virtutes, ",
+   "source": "nune",
+   "printed": "nunc",
+   "after": " ita",
+   "printPage": 202,
+   "scanImage": "n223"
+  }
+ ],
+ "publicBuild": "The 23 Latin corrections. Two more were approved in the English translation, which this build leaves out."
+}
