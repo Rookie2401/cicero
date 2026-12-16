@@ -1,55 +1,46 @@
 {
-  "upstream": {
-    "repository": "Rookie2401/go-v0",
-    "commit": "89fff56e5857e0abc93385df0f5c32871988282a",
-    "sourcePath": "vendor/go-v0-augustinus"
-  },
-  "publishedBibliaBaseline": {
-    "repository": "Rookie2401/biblia",
-    "sourceCommit": "a46e3e3988af573b4abac6a02db3a5d36823a770",
-    "buildId": "f7ac449d8260",
-    "commit": "36d1d7ed21eefba08798c78b22de8ba1cbab308f",
-    "note": "Published Biblia source baseline audited against the shared reader; Augustinus commit above supplies the author-edition reader shell."
-  },
-  "adaptedFiles": [
-    "packages/biblia/src/augustinus.ts",
-    "packages/biblia/src/edition.ts",
-    "packages/biblia/src/author.ts",
-    "packages/biblia/src/usfm.ts",
-    "packages/biblia/src/app.ts",
-    "packages/biblia/main.ts",
-    "packages/biblia/src/latin.ts",
-    "packages/biblia/styles.css",
-    "packages/biblia/editions/cicero/edition-cicero.css",
-    "packages/biblia/vite.config.ts",
-    "packages/biblia/config.json",
-    "packages/biblia/public/sw.js"
-  ],
-  "retainedSharedModules": [
-    "packages/biblia/src/place.ts",
-    "packages/biblia/src/canon.ts",
-    "packages/biblia/src/repo.ts",
-    "packages/biblia/src/account.ts",
-    "packages/biblia/src/queue.ts",
-    "packages/biblia/src/session.ts",
-    "packages/biblia/src/adapters.ts",
-    "src/adapters/la.ts",
-    "packages/golearn-extension/src/parser/**",
-    "packages/golearn-extension/src/popup/**",
-    "packages/golearn-extension/src/store/**",
-    "packages/repository-contract/**",
-    "packages/repository-local/**",
-    "packages/repository-service/**",
-    "packages/repository-sync/**"
-  ],
-  "scope": "Scoped committed source snapshot with Cicero edition metadata, per-section bilingual witness, editorial notes, local language-view preference, delayed Latin lexicon, and blank Repository service URL.",
-  "positionFix": {
-    "date": "2026-12-13",
-    "files": [
-      "packages/biblia/src/app.ts",
-      "packages/biblia/styles.css"
-    ],
-    "summary": "Language-view switch moved into the pinned reader header; a view change keeps the section at the reading line; the place is recorded and restored by depth while only the English is shown; shared place.ts unchanged.",
-    "verifiedBy": "integration/browser-position.mjs (29/29, Chrome 390 px)"
-  }
+ "upstream": {
+  "repository": "Rookie2401/go-v0",
+  "commit": "89fff56e5857e0abc93385df0f5c32871988282a",
+  "sourcePath": "vendor/go-v0-augustinus"
+ },
+ "publishedBibliaBaseline": {
+  "repository": "Rookie2401/biblia",
+  "sourceCommit": "a46e3e3988af573b4abac6a02db3a5d36823a770",
+  "buildId": "f7ac449d8260",
+  "commit": "36d1d7ed21eefba08798c78b22de8ba1cbab308f",
+  "note": "Published Biblia source baseline audited against the shared reader; Augustinus commit above supplies the author-edition reader shell."
+ },
+ "adaptedFiles": [
+  "packages/biblia/src/augustinus.ts",
+  "packages/biblia/src/edition.ts",
+  "packages/biblia/src/author.ts",
+  "packages/biblia/src/usfm.ts",
+  "packages/biblia/src/app.ts",
+  "packages/biblia/main.ts",
+  "packages/biblia/src/latin.ts",
+  "packages/biblia/styles.css",
+  "packages/biblia/editions/cicero/edition-cicero.css",
+  "packages/biblia/vite.config.ts",
+  "packages/biblia/config.json",
+  "packages/biblia/public/sw.js"
+ ],
+ "retainedSharedModules": [
+  "packages/biblia/src/place.ts",
+  "packages/biblia/src/canon.ts",
+  "packages/biblia/src/repo.ts",
+  "packages/biblia/src/account.ts",
+  "packages/biblia/src/queue.ts",
+  "packages/biblia/src/session.ts",
+  "packages/biblia/src/adapters.ts",
+  "src/adapters/la.ts",
+  "packages/golearn-extension/src/parser/**",
+  "packages/golearn-extension/src/popup/**",
+  "packages/golearn-extension/src/store/**",
+  "packages/repository-contract/**",
+  "packages/repository-local/**",
+  "packages/repository-service/**",
+  "packages/repository-sync/**"
+ ],
+ "scope": "Scoped committed source snapshot with Cicero edition metadata, Latin text only, editorial notes, delayed Latin lexicon, and blank Repository service URL."
 }

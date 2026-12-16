@@ -1,6 +1,6 @@
 # Cicero
 
-A reader for the Latin works of Marcus Tullius Cicero, with English beside 38 of them and dictionary lookup for every Latin word.
+A Latin-only reader for the works of Marcus Tullius Cicero, with dictionary lookup for the Latin words. It carries no translation.
 
 Open it at https://rookie2401.github.io/cicero/
 

@@ -6,8 +6,7 @@
   "books": 185,
   "chapters": 3801,
   "sections": 12911,
-  "words": 1140854,
-  "englishSections": 4680
+  "words": 1140854
  },
  "works": [
   {
@@ -38,9 +37,7 @@
    "additionsMarked": 11,
    "deletionsMarked": 9,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-legibus",
@@ -55,9 +52,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 10,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "academici-libri",
@@ -72,9 +67,7 @@
    "additionsMarked": 10,
    "deletionsMarked": 7,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "lucullus",
@@ -89,9 +82,7 @@
    "additionsMarked": 43,
    "deletionsMarked": 23,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "paradoxa-stoicorum",
@@ -106,9 +97,7 @@
    "additionsMarked": 2,
    "deletionsMarked": 6,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-finibus",
@@ -123,9 +112,7 @@
    "additionsMarked": 73,
    "deletionsMarked": 24,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "tusculanae-disputationes",
@@ -140,9 +127,7 @@
    "additionsMarked": 60,
    "deletionsMarked": 28,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-natura-deorum",
@@ -157,9 +142,7 @@
    "additionsMarked": 46,
    "deletionsMarked": 18,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-senectute",
@@ -174,12 +157,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 85,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-amicitia",
@@ -194,12 +172,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 104,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-divinatione",
@@ -214,12 +187,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 282,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-fato",
@@ -234,9 +202,7 @@
    "additionsMarked": 4,
    "deletionsMarked": 3,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "timaeus",
@@ -251,9 +217,7 @@
    "additionsMarked": 17,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-inventione",
@@ -268,9 +232,7 @@
    "additionsMarked": 9,
    "deletionsMarked": 93,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-oratore",
@@ -285,9 +247,7 @@
    "additionsMarked": 50,
    "deletionsMarked": 130,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "partitiones-oratoriae",
@@ -302,9 +262,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 35,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "brutus",
@@ -319,9 +277,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "orator",
@@ -336,9 +292,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 38,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-optimo-genere-oratorum",
@@ -353,9 +307,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 4,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "topica",
@@ -370,9 +322,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 28,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": null
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-quinctio",
@@ -387,12 +337,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 99,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-roscio-amerino",
@@ -407,12 +352,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 154,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-roscio-comoedo",
@@ -427,12 +367,7 @@
    "additionsMarked": 20,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 56,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-tullio",
@@ -447,12 +382,7 @@
    "additionsMarked": 36,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 56,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "divinatio-in-caecilium",
@@ -467,12 +397,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 73,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "in-verrem",
@@ -487,12 +412,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 35,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 974,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-fonteio",
@@ -507,12 +427,7 @@
    "additionsMarked": 38,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 49,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-caecina",
@@ -527,12 +442,7 @@
    "additionsMarked": 19,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 104,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-imperio-cn-pompei",
@@ -547,12 +457,7 @@
    "additionsMarked": 3,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 71,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-cluentio",
@@ -567,12 +472,7 @@
    "additionsMarked": 18,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 202,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-lege-agraria",
@@ -587,14 +487,7 @@
    "additionsMarked": 50,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 149,
-    "sectionsWithoutEnglish": [
-     "1.2f"
-    ]
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-rabirio-perduellionis-reo",
@@ -609,14 +502,7 @@
    "additionsMarked": 77,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 38,
-    "sectionsWithoutEnglish": [
-     "38b"
-    ]
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "in-catilinam",
@@ -631,12 +517,7 @@
    "additionsMarked": 8,
    "deletionsMarked": 1,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 115,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-murena",
@@ -651,12 +532,7 @@
    "additionsMarked": 41,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 90,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-sulla",
@@ -671,12 +547,7 @@
    "additionsMarked": 15,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 93,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-archia",
@@ -691,12 +562,7 @@
    "additionsMarked": 10,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 32,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-flacco",
@@ -711,14 +577,7 @@
    "additionsMarked": 20,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 106,
-    "sectionsWithoutEnglish": [
-     "fragments"
-    ]
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "post-reditum-in-senatu",
@@ -733,12 +592,7 @@
    "additionsMarked": 3,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 39,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "post-reditum-ad-quirites",
@@ -753,12 +607,7 @@
    "additionsMarked": 17,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 25,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-domo-sua",
@@ -773,12 +622,7 @@
    "additionsMarked": 41,
    "deletionsMarked": 5,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 147,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-haruspicum-responso",
@@ -793,12 +637,7 @@
    "additionsMarked": 11,
    "deletionsMarked": 1,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 63,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-sestio",
@@ -813,12 +652,7 @@
    "additionsMarked": 39,
    "deletionsMarked": 3,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 147,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "in-vatinium",
@@ -833,12 +667,7 @@
    "additionsMarked": 8,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 41,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-caelio",
@@ -853,12 +682,7 @@
    "additionsMarked": 6,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 80,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "de-provinciis-consularibus",
@@ -873,12 +697,7 @@
    "additionsMarked": 15,
    "deletionsMarked": 1,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 47,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-balbo",
@@ -893,12 +712,7 @@
    "additionsMarked": 30,
    "deletionsMarked": 1,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 65,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "in-pisonem",
@@ -913,26 +727,7 @@
    "additionsMarked": 15,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 105,
-    "sectionsWithoutEnglish": [
-     "fr2",
-     "fr3",
-     "fr4",
-     "fr5",
-     "fr6",
-     "fr7",
-     "fr8",
-     "fr10",
-     "fr14",
-     "fr16",
-     "fr17",
-     "fr18",
-     "fr19"
-    ]
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-plancio",
@@ -947,12 +742,7 @@
    "additionsMarked": 18,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 104,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-scauro",
@@ -967,16 +757,7 @@
    "additionsMarked": 30,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 73,
-    "sectionsWithoutEnglish": [
-     "45c",
-     "45g",
-     "51"
-    ]
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-rabirio-postumo",
@@ -991,12 +772,7 @@
    "additionsMarked": 42,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 48,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-milone",
@@ -1011,12 +787,7 @@
    "additionsMarked": 6,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 105,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-marcello",
@@ -1031,12 +802,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 34,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-ligario",
@@ -1051,12 +817,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 38,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "pro-rege-deiotaro",
@@ -1071,12 +832,7 @@
    "additionsMarked": 1,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 43,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "philippicae",
@@ -1091,12 +847,7 @@
    "additionsMarked": 41,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": {
-    "passages": 544,
-    "sectionsWithoutEnglish": []
-   },
-   "latinLicence": "CC BY-SA 4.0",
-   "englishLicence": "CC BY-SA 4.0"
+   "latinLicence": "CC BY-SA 4.0"
   },
   {
    "id": "ad-familiares",
@@ -1171,9 +922,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "cum-quaestor-lilybaeo",
@@ -1188,9 +937,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-cornelio",
@@ -1205,9 +952,7 @@
    "additionsMarked": 28,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "in-toga-candida",
@@ -1222,9 +967,7 @@
    "additionsMarked": 7,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "in-clodium-et-curionem",
@@ -1239,9 +982,7 @@
    "additionsMarked": 10,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-aere-alieno-milonis",
@@ -1256,9 +997,7 @@
    "additionsMarked": 2,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-rege-alexandrino",
@@ -1273,9 +1012,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "contra-contionem-metelli",
@@ -1290,9 +1027,7 @@
    "additionsMarked": 1,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-vareno",
@@ -1307,9 +1042,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-oppio",
@@ -1324,9 +1057,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-manilio",
@@ -1341,9 +1072,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-fundanio",
@@ -1358,9 +1087,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-gallio",
@@ -1375,9 +1102,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "cum-a-ludis",
@@ -1392,9 +1117,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "pro-negotiatoribus-achaeis",
@@ -1409,9 +1132,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "commentarii-causarum",
@@ -1426,9 +1147,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "hortensius",
@@ -1443,9 +1162,7 @@
    "additionsMarked": 5,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "consolatio",
@@ -1460,9 +1177,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 2,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-gloria",
@@ -1477,9 +1192,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-virtutibus",
@@ -1494,9 +1207,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "oeconomicus",
@@ -1511,9 +1222,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "protagoras",
@@ -1528,9 +1237,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-iure-civili",
@@ -1545,9 +1252,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-auguriis",
@@ -1562,9 +1267,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "cato-laudatio",
@@ -1579,9 +1282,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-consiliis-suis",
@@ -1596,9 +1297,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "epistularum-fragmenta",
@@ -1613,9 +1312,7 @@
    "additionsMarked": 2,
    "deletionsMarked": 1,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "aratea",
@@ -1630,9 +1327,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "de-consulatu-suo",
@@ -1647,9 +1342,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "marius",
@@ -1664,9 +1357,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "limon",
@@ -1681,9 +1372,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "alcyones",
@@ -1698,9 +1387,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "elegia",
@@ -1715,9 +1402,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "epigrammata",
@@ -1732,9 +1417,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   },
   {
    "id": "fragmenta-incerta",
@@ -1749,9 +1432,7 @@
    "additionsMarked": 0,
    "deletionsMarked": 0,
    "approvedCorrections": 0,
-   "english": null,
-   "latinLicence": "Public domain",
-   "englishLicence": null
+   "latinLicence": "Public domain"
   }
  ]
 }

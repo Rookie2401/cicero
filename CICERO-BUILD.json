@@ -6,21 +6,20 @@
   },
   "adaptations": [
     "Cicero author edition: works, groups and source metadata from cicero-works.json",
-    "section-level English side by side; English is plain text and never sent to the Latin analyser",
+    "Latin only: no translation, no translator’s note and no language switch",
     "section notes and separate print page references",
-    "persisted Parallel/Latin/English reader mode; works without English are shown in Latin only",
     "letters and works without chapters carry their own chapter names",
     "approved corrections marked ⟨ ⟩, and [add:…], [del:…] and [gap …] labels, taken out for word lookup only",
     "sentences also cut before a lower-case word in editions that print them so",
     "full Latin lexicon deferred until the first word tap",
-    "standalone Repository service URL disabled; no automatic sign-in, enrolment or event posts"
+    "the shared GoLearn account is offered, never required; a signed-out reader sends nothing to it"
   ],
   "corpus": {
     "works": 95,
     "books": 185,
     "chapters": 3801,
     "sections": 12911,
-    "withEnglish": 4680,
+    "withEnglish": 0,
     "approvedCorrections": 23
   },
   "works": [
@@ -82,25 +81,19 @@
       "id": "de-senectute",
       "books": 1,
       "latinSha256": "960548c92afce9957fbfa47d1b8ed52f3a640a43071e15ad1f48bfd75f412ee8",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "41f0c2d1f2274d6d5eddd48dd3e273f5b26af1ccc9473c5a6deae2ebeb07e74d",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-amicitia",
       "books": 1,
       "latinSha256": "aec9ef4463ce2b7e7991e87a4aecd64e962733643064d730d0f985c3a275e8b7",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "efcd86cc704552f1d96d7ff5e02389f88aaf43d9e0565bdd51b3eb0468395e01",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-divinatione",
       "books": 2,
       "latinSha256": "7db6a91c30efbfc11fdbc75d461ecc39914943060d2ede8212fb581f68dd2879",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "ce085de1fc070448e3f3622264670fa7ce2a37a19f160b2d7ad56bfb91af1808",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-fato",
@@ -160,281 +153,211 @@
       "id": "pro-quinctio",
       "books": 1,
       "latinSha256": "de2c19dd6b8cd44a4149537213e051f297720f30a6ef445394d92f0b1e963630",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "00701a802bd1ead9f4e42a83614fa71a173381260b09d617510deebf27c3201b",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-roscio-amerino",
       "books": 1,
       "latinSha256": "5b4904e91f6df83f862851b2508ac02c93a66bd605a1170ef0fe500d6c5dde4c",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "35e7700b5ad13d1bd3a20c9345f11bd4a131d61bfd05f49264afae8b4440de95",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-roscio-comoedo",
       "books": 1,
       "latinSha256": "587f20417f4ff907e82b972d148765674adf5c956f1e5508ea7bb480e8978fa0",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "68b9d7c2e8a99f448a90fe35d3340899edadc83c26f65ffb35b4e990a9fd0cd8",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-tullio",
       "books": 1,
       "latinSha256": "e2957e9b48df9978e4e77100bb151a64f999dc6c68e44ba4bbf05543b073733d",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "36544f318a3b1da0382f38188f4bcf78482f74b86163546a639f9675281ff69e",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "divinatio-in-caecilium",
       "books": 1,
       "latinSha256": "1f82f0e169e2710eae826a6c543edbd95c416556dd2fde764674ff3dc386d0ed",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "35c70a82c281f06e9d5f5327cf533ce9779845bc27365993471690e2bfdcd68b",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "in-verrem",
       "books": 6,
       "latinSha256": "fcf6691b575e9eca37a4ba40c20d7fc03ed86a008aa164f70be12267d031e470",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "cf2aab94caf091541fc62b3ae8d886bddecb8e4e84e8e8da5ce4a1f7b9986e8b",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-fonteio",
       "books": 1,
       "latinSha256": "428f16d9717e7f0503aee5748ed2a9daa562d7289b162ac0dc02ea0eae304a36",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "6767fb187d7dddbc0c42c18147cdedae17c67917cb08f987c4d65ada037acb1d",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-caecina",
       "books": 1,
       "latinSha256": "78c8c47b0701184f67b8604d97d58e636de7da67fe854e061f3fdb4c7c763b07",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "a9c4ad17fd7aa5912255dc48af792383bd2859066238cc1594f393ab68b06ae6",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-imperio-cn-pompei",
       "books": 1,
       "latinSha256": "a01eb4f9f78eb06550651fd6145bd029dff6557f19f384b87e286f19e32e59d9",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "0d2c368015969f48da1e4aab19033b857aa1520b6da60ae221445e18097b6055",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-cluentio",
       "books": 1,
       "latinSha256": "f096b7e7a676f29b1085f42bf3289f2affec8f2af3c470ca732eb7e9926f0bf6",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "77ea1b32aa306e3af413f4f0aa6bde1a3ea4f9d1322ba944fac674cb7fd5423e",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-lege-agraria",
       "books": 3,
       "latinSha256": "c33ed069f70b9ec71fc020c40d262c42dd91d842270282a144f0ae0ce34cb7b4",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "95d0654192a47c1428cde3e30de956d595b72efb2f2067bc83bfcfaf1c0bb347",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-rabirio-perduellionis-reo",
       "books": 1,
       "latinSha256": "445a44b87df1a6f9a17e27164be00cf70b57a5e99f43623fecb3bfa255b9ade3",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "be7c1cd44c4c288147b79281802bf35206a64d59259f4dd316517f6183ba4727",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "in-catilinam",
       "books": 4,
       "latinSha256": "e72089503913d842b5c80d6e36ea112299a418c1f066d27fb514032e88e45e44",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "b2eb4efd038799e581fec3ebdbfe5ab78f41c1b408c76f1da8ebab9b279df07f",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-murena",
       "books": 1,
       "latinSha256": "5fdcfb81cd809a7870d486c42c18495cb3526077f9a0c371e0ad64cecc9641e4",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "edc0a86700bd85585dbf04049ad4c6eade2e925dc4a2a0f2fb3769727f0233c3",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-sulla",
       "books": 1,
       "latinSha256": "6b1a46da468155d2ccecd362d43021018094b076e495621352b67d76a93c5984",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "d6efcd44571eb0788db6506aca231a1dfdf93d47a7a6b31cbd263e13b0d73ad7",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-archia",
       "books": 1,
       "latinSha256": "4de862d9ec6a4736b9166b7b965881e6bc647ac840607d5c0a1b29167f85d8fb",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "e38e6f7b9ec67716f41cd174b8c60325b25b6fd60391293b1e5fdfd54edef986",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-flacco",
       "books": 1,
       "latinSha256": "37a8957e0c106b6e447e40b5c02f1a03c43a5c24d66d3d529feaf7bfec2dc7f7",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "a5dc2b4d7ef72b20ad65710bb8dceb29b6b6e803a331aa205046144728da004f",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "post-reditum-in-senatu",
       "books": 1,
       "latinSha256": "a4cc5876e6588a91e1696681089a7e1b06cd92902b7bd01288054778a881cee7",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "8fa1e79238415fe040822369631d9bbc76dda14aa48dff907228736d8673039c",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "post-reditum-ad-quirites",
       "books": 1,
       "latinSha256": "8016fec0c7239d1723c092d247d8e1f6d797776ed81c6d44e81ab2b11fa22861",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "7fa34e154fca238d8ebe39991cd06899984362faf622461a5753702b26114d7a",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-domo-sua",
       "books": 1,
       "latinSha256": "135c83ae28bcde89f3383fd58283461402b66dfe8e3ff8b6fd848d7fde757a82",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "5229bdfeda904897db4b9f9a2a24c07b489ffdcddc2fa3e4161a11cd9f0468aa",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-haruspicum-responso",
       "books": 1,
       "latinSha256": "7f118239949adfdd79ad3470d6e014d967bb2ac1c0f584b792a14d771d73ac07",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "f5342a66a38cbe453b523162267b4f54cbfcb9e53e443d1411cccf1aee19b050",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-sestio",
       "books": 1,
       "latinSha256": "f1d78fe464cdc46fed0d96eb064af9bf55d045a25aaa4c54a82d73659184f4e5",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "e86260c26940288d6bd7b811019c5c04ef07b9eb3d62b44359b00f328d24246c",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "in-vatinium",
       "books": 1,
       "latinSha256": "a2f7ed142718afbecb26435c8d8bd9ba59fea08ee4dbcdd06b9cde6767e31534",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "a87ec9b10c762f5060ad9d6f9e0a90ecbfbf751c516a19f69b4d14bcf84d33e3",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-caelio",
       "books": 1,
       "latinSha256": "a4ec375307810b13a185dd64eb02650220a63bfd86f67764f9407462c1d38ec2",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "2accac35be131069eb614c32edafd6cd0858861c5bd1bad651488dff72a18323",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "de-provinciis-consularibus",
       "books": 1,
       "latinSha256": "80a7a5bd96302b6f163419c7defa1482af00e1b7208d9ba8b7f6e12a0b1e45d3",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "6ee4d95be7605958921d878dab676776c7a73450f4c853cf803ea15ecabb6add",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-balbo",
       "books": 1,
       "latinSha256": "4b7e2bde236020f5b147cc9b5ca55d34b5e039b1ed239d85baf63f391faaaa27",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "79c1af165847d3951cce092e909e6cba7c4b67418a3dbb66b5e1e9203df80446",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "in-pisonem",
       "books": 1,
       "latinSha256": "38000abe8df7f551034a5f7859b1c5cbd2c3ba56dbfbb6871a7faaf55e5a904d",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "2bbd9696cff12e00e5d6f20d31ea2ff87c8f0061b5df29f6767dfcd1b5d3ce0e",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-plancio",
       "books": 1,
       "latinSha256": "46a21f6704c160fdda8d93dcd0ebabd39cc2a7616328dbca4ab820311ad6b0cc",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "26a0c471ab44681ae4c3aafde0dbb3d697f55ca25c639d9a727a11428c6d5414",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-scauro",
       "books": 1,
       "latinSha256": "163b7d32f64ed930252e70a1d8ecd1035d39496946696c459a031afa096787dd",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "30ef2de00d6761b1330a30b2d3b197b5bf56c81790a131a43bfb69b3cc9af4fa",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-rabirio-postumo",
       "books": 1,
       "latinSha256": "fd2c8def0e20451beb1c933400bcff39ff753bc178f852cbddc6804ab80853a2",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "6ec220e7abe3983b532609b873b71492aef3e061bcc16409d6a76994aab3c6e6",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-milone",
       "books": 1,
       "latinSha256": "6bf7ef37e597573089109c9f3df002ba9a4ab19bc29f6c0ec5e47396fa8232f5",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "b3dd6e45eaf5793c717601eb58cd7fcf504a6057042ee0b650428585815d422a",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-marcello",
       "books": 1,
       "latinSha256": "5f45244dcd3a4f47da5bd7dcd3e3359b33f8ce51ea7e148a759552732f80a5ee",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "3714745ed7dd18e6cba7d81931c7a30b7baeb1b1935594e8df54565084369d2e",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-ligario",
       "books": 1,
       "latinSha256": "defc7354bdeeeeedf1d6ee9afbd247ef6df3f60fedb9f0ce7101352ea9c47df2",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "662e5e2d4a497d7006c6af0391598edb8acdf22841ea603ebffb8c8bfc87da65",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "pro-rege-deiotaro",
       "books": 1,
       "latinSha256": "979ac67fb40d93b57b13f497cbc3925dcf64a9fee279847afac20b053a093c07",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "bfdf0bdc2583cf230cd249a90ee7f6817c9c2dbc913c9da3ec23b2f4ddda82fa",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "philippicae",
       "books": 14,
       "latinSha256": "d24547ababbd3c79026b5c627129e934ce622446d9c0f37bd407315518012d25",
-      "latinLicence": "CC BY-SA 4.0",
-      "englishSha256": "68bd8e5195e13116f0f2f9bd9ea531f288cc228f3ad13b4fd8d8b2cefd3e0b8d",
-      "englishLicence": "CC BY-SA 4.0"
+      "latinLicence": "CC BY-SA 4.0"
     },
     {
       "id": "ad-familiares",
@@ -671,7 +594,7 @@
       "latinLicence": "Public domain"
     }
   ],
-  "serviceUrl": "",
+  "serviceUrl": "https://go-v0.onrender.com",
   "provenance": [
     "provenance/NOTICE.md",
     "provenance/corrections.json",

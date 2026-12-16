@@ -17,7 +17,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "Reading text is extracted from the pinned Perseus TEI witnesses. XML <note> content is stored as section notes; whitespace is normalized. Perseus <del> content is visibly marked [del:…], and <gap reason=\"…\"/> is marked [gap …]. In Book II, 25 transcription slips of the digital files (23 Latin, 2 English) are put right to the wording of the printed edition, each inside ⟨ ⟩ and explained in the section’s notes. Printed orthography, punctuation, section labels, and source readings are otherwise retained; no conjecture or alternate reading replaces the reading text, and no editions are silently blended. Suspected slips in Books I and III are named in the notes and left as the source has them."
+      "changes": "Reading text is extracted from the pinned Perseus TEI files. XML <note> content is stored as section notes; whitespace is normalized. Perseus <del> content is visibly marked [del:…], and <gap reason=\"…\"/> is marked [gap …]. In Book II, 23 transcription slips of the digital file are put right to the wording of the printed edition, each inside ⟨ ⟩ and explained in the section’s notes. Printed orthography, punctuation, section labels, and source readings are otherwise retained; no conjecture or alternate reading replaces the reading text, and no editions are silently blended. Suspected slips in Books I and III are named in the notes and left as the source has them."
     },
     {
       "title": "De re publica",
@@ -35,7 +35,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part: the palimpsest with large losses, the Dream of Scipio, and quotations. Losses are marked where the edition marks them."
     },
     {
@@ -73,7 +73,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part: most of one book of the revised version and quotations from the others."
     },
     {
@@ -92,7 +92,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The second book of the first version of the Academica; the first, the Catulus, is lost."
     },
     {
@@ -111,7 +111,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De finibus bonorum et malorum",
@@ -129,7 +129,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Tusculanae disputationes",
@@ -147,7 +147,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De natura deorum",
@@ -165,7 +165,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Part of Book III is lost."
     },
     {
@@ -184,20 +184,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi051/phi0474.phi051.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "41f0c2d1f2274d6d5eddd48dd3e273f5b26af1ccc9473c5a6deae2ebeb07e74d",
-          "urn": "urn:cts:latinLit:phi0474.phi051.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Laelius de amicitia",
@@ -215,20 +202,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi052/phi0474.phi052.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "efcd86cc704552f1d96d7ff5e02389f88aaf43d9e0565bdd51b3eb0468395e01",
-          "urn": "urn:cts:latinLit:phi0474.phi052.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De divinatione",
@@ -246,20 +220,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. William Armistead Falconer. William Heinemann; G. P. Putnam's Sons, 1923, 1927",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi053/phi0474.phi053.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "ce085de1fc070448e3f3622264670fa7ce2a37a19f160b2d7ad56bfb91af1808",
-          "urn": "urn:cts:latinLit:phi0474.phi053.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De fato",
@@ -277,7 +238,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part: the beginning, the end and a stretch within are lost."
     },
     {
@@ -296,7 +257,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part: Cicero's version of a portion of Plato's dialogue."
     },
     {
@@ -315,7 +276,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De oratore",
@@ -333,7 +294,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Partitiones oratoriae",
@@ -351,7 +312,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Brutus",
@@ -369,7 +330,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Orator",
@@ -387,7 +348,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De optimo genere oratorum",
@@ -405,7 +366,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Topica",
@@ -423,7 +384,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro P. Quinctio",
@@ -441,20 +402,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi001/phi0474.phi001.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "00701a802bd1ead9f4e42a83614fa71a173381260b09d617510deebf27c3201b",
-          "urn": "urn:cts:latinLit:phi0474.phi001.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro Sex. Roscio Amerino",
@@ -472,20 +420,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi002/phi0474.phi002.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "35e7700b5ad13d1bd3a20c9345f11bd4a131d61bfd05f49264afae8b4440de95",
-          "urn": "urn:cts:latinLit:phi0474.phi002.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro Q. Roscio comoedo",
@@ -503,20 +438,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi003/phi0474.phi003.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "68b9d7c2e8a99f448a90fe35d3340899edadc83c26f65ffb35b4e990a9fd0cd8",
-          "urn": "urn:cts:latinLit:phi0474.phi003.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The beginning and the end are lost."
     },
     {
@@ -535,20 +457,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi006/phi0474.phi006.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "36544f318a3b1da0382f38188f4bcf78482f74b86163546a639f9675281ff69e",
-          "urn": "urn:cts:latinLit:phi0474.phi006.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in fragments of palimpsests."
     },
     {
@@ -567,20 +476,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi004/phi0474.phi004.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "35c70a82c281f06e9d5f5327cf533ce9779845bc27365993471690e2bfdcd68b",
-          "urn": "urn:cts:latinLit:phi0474.phi004.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "In C. Verrem",
@@ -598,20 +494,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "English translation; the file names no translator. Henry G. Bohn; George Bell and Sons, 1856, 1903",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi005/phi0474.phi005.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "cf2aab94caf091541fc62b3ae8d886bddecb8e4e84e8e8da5ce4a1f7b9986e8b",
-          "urn": "urn:cts:latinLit:phi0474.phi005.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro M. Fonteio",
@@ -629,20 +512,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi007/phi0474.phi007.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "6767fb187d7dddbc0c42c18147cdedae17c67917cb08f987c4d65ada037acb1d",
-          "urn": "urn:cts:latinLit:phi0474.phi007.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part. Nine excerpts from another manuscript stand in the group of fragments."
     },
     {
@@ -661,20 +531,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi008/phi0474.phi008.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "a9c4ad17fd7aa5912255dc48af792383bd2859066238cc1594f393ab68b06ae6",
-          "urn": "urn:cts:latinLit:phi0474.phi008.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De imperio Cn. Pompei",
@@ -692,20 +549,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi009/phi0474.phi009.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "0d2c368015969f48da1e4aab19033b857aa1520b6da60ae221445e18097b6055",
-          "urn": "urn:cts:latinLit:phi0474.phi009.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro A. Cluentio",
@@ -723,20 +567,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi010/phi0474.phi010.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "77ea1b32aa306e3af413f4f0aa6bde1a3ea4f9d1322ba944fac674cb7fd5423e",
-          "urn": "urn:cts:latinLit:phi0474.phi010.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De lege agraria",
@@ -754,20 +585,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi011/phi0474.phi011.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "95d0654192a47c1428cde3e30de956d595b72efb2f2067bc83bfcfaf1c0bb347",
-          "urn": "urn:cts:latinLit:phi0474.phi011.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The beginning of the first speech is lost."
     },
     {
@@ -786,20 +604,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi012/phi0474.phi012.perseus-eng3.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "be7c1cd44c4c288147b79281802bf35206a64d59259f4dd316517f6183ba4727",
-          "urn": "urn:cts:latinLit:phi0474.phi012.perseus-eng3",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part."
     },
     {
@@ -818,20 +623,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi013/phi0474.phi013.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "b2eb4efd038799e581fec3ebdbfe5ab78f41c1b408c76f1da8ebab9b279df07f",
-          "urn": "urn:cts:latinLit:phi0474.phi013.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro L. Murena",
@@ -849,20 +641,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi014/phi0474.phi014.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "edc0a86700bd85585dbf04049ad4c6eade2e925dc4a2a0f2fb3769727f0233c3",
-          "urn": "urn:cts:latinLit:phi0474.phi014.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro P. Sulla",
@@ -880,20 +659,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi015/phi0474.phi015.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "d6efcd44571eb0788db6506aca231a1dfdf93d47a7a6b31cbd263e13b0d73ad7",
-          "urn": "urn:cts:latinLit:phi0474.phi015.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro Archia poeta",
@@ -911,20 +677,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi016/phi0474.phi016.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "e38e6f7b9ec67716f41cd174b8c60325b25b6fd60391293b1e5fdfd54edef986",
-          "urn": "urn:cts:latinLit:phi0474.phi016.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro L. Flacco",
@@ -942,20 +695,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi017/phi0474.phi017.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "a5dc2b4d7ef72b20ad65710bb8dceb29b6b6e803a331aa205046144728da004f",
-          "urn": "urn:cts:latinLit:phi0474.phi017.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in part."
     },
     {
@@ -974,20 +714,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi019/phi0474.phi019.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "8fa1e79238415fe040822369631d9bbc76dda14aa48dff907228736d8673039c",
-          "urn": "urn:cts:latinLit:phi0474.phi019.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Post reditum ad Quirites",
@@ -1005,20 +732,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi018/phi0474.phi018.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "7fa34e154fca238d8ebe39991cd06899984362faf622461a5753702b26114d7a",
-          "urn": "urn:cts:latinLit:phi0474.phi018.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De domo sua",
@@ -1036,20 +750,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi020/phi0474.phi020.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "5229bdfeda904897db4b9f9a2a24c07b489ffdcddc2fa3e4161a11cd9f0468aa",
-          "urn": "urn:cts:latinLit:phi0474.phi020.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De haruspicum responso",
@@ -1067,20 +768,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi021/phi0474.phi021.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "f5342a66a38cbe453b523162267b4f54cbfcb9e53e443d1411cccf1aee19b050",
-          "urn": "urn:cts:latinLit:phi0474.phi021.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro P. Sestio",
@@ -1098,20 +786,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi022/phi0474.phi022.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "e86260c26940288d6bd7b811019c5c04ef07b9eb3d62b44359b00f328d24246c",
-          "urn": "urn:cts:latinLit:phi0474.phi022.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "In P. Vatinium",
@@ -1129,20 +804,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi023/phi0474.phi023.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "a87ec9b10c762f5060ad9d6f9e0a90ecbfbf751c516a19f69b4d14bcf84d33e3",
-          "urn": "urn:cts:latinLit:phi0474.phi023.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro M. Caelio",
@@ -1160,20 +822,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi024/phi0474.phi024.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "2accac35be131069eb614c32edafd6cd0858861c5bd1bad651488dff72a18323",
-          "urn": "urn:cts:latinLit:phi0474.phi024.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "De provinciis consularibus",
@@ -1191,20 +840,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi025/phi0474.phi025.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "6ee4d95be7605958921d878dab676776c7a73450f4c853cf803ea15ecabb6add",
-          "urn": "urn:cts:latinLit:phi0474.phi025.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro L. Balbo",
@@ -1222,20 +858,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi026/phi0474.phi026.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "79c1af165847d3951cce092e909e6cba7c4b67418a3dbb66b5e1e9203df80446",
-          "urn": "urn:cts:latinLit:phi0474.phi026.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "In L. Pisonem",
@@ -1253,20 +876,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi027/phi0474.phi027.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "2bbd9696cff12e00e5d6f20d31ea2ff87c8f0061b5df29f6767dfcd1b5d3ce0e",
-          "urn": "urn:cts:latinLit:phi0474.phi027.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The beginning survives only in fragments."
     },
     {
@@ -1285,20 +895,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi028/phi0474.phi028.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "26a0c471ab44681ae4c3aafde0dbb3d697f55ca25c639d9a727a11428c6d5414",
-          "urn": "urn:cts:latinLit:phi0474.phi028.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro M. Scauro",
@@ -1316,20 +913,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1856, 1917",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi029/phi0474.phi029.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "30ef2de00d6761b1330a30b2d3b197b5bf56c81790a131a43bfb69b3cc9af4fa",
-          "urn": "urn:cts:latinLit:phi0474.phi029.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ],
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "Survives in fragments of palimpsests and quotations."
     },
     {
@@ -1348,20 +932,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi030/phi0474.phi030.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "6ec220e7abe3983b532609b873b71492aef3e061bcc16409d6a76994aab3c6e6",
-          "urn": "urn:cts:latinLit:phi0474.phi030.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro T. Milone",
@@ -1379,20 +950,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi031/phi0474.phi031.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "b3dd6e45eaf5793c717601eb58cd7fcf504a6057042ee0b650428585815d422a",
-          "urn": "urn:cts:latinLit:phi0474.phi031.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro M. Marcello",
@@ -1410,20 +968,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi032/phi0474.phi032.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "3714745ed7dd18e6cba7d81931c7a30b7baeb1b1935594e8df54565084369d2e",
-          "urn": "urn:cts:latinLit:phi0474.phi032.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro Q. Ligario",
@@ -1441,20 +986,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi033/phi0474.phi033.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "662e5e2d4a497d7006c6af0391598edb8acdf22841ea603ebffb8c8bfc87da65",
-          "urn": "urn:cts:latinLit:phi0474.phi033.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Pro rege Deiotaro",
@@ -1472,20 +1004,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. George Bell and Sons, 1875, 1886",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi034/phi0474.phi034.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "bfdf0bdc2583cf230cd249a90ee7f6817c9c2dbc913c9da3ec23b2f4ddda82fa",
-          "urn": "urn:cts:latinLit:phi0474.phi034.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Philippicae",
@@ -1503,20 +1022,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
-      "witnesses": [
-        {
-          "id": "english",
-          "title": "Trans. Charles Duke Yonge. Henry G. Bohn; George Bell and Sons, 1853, 1894",
-          "url": "https://github.com/PerseusDL/canonical-latinLit",
-          "file": "sources/canonical-latinLit/data/phi0474/phi035/phi0474.phi035.perseus-eng2.xml",
-          "commit": "ec4cd4eacc2fb15239e769bb45e8cc4770ee2412",
-          "sha256": "68bd8e5195e13116f0f2f9bd9ea531f288cc228f3ad13b4fd8d8b2cefd3e0b8d",
-          "urn": "urn:cts:latinLit:phi0474.phi035.perseus-eng2",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        }
-      ]
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Epistulae ad familiares",
@@ -1534,7 +1040,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The collection holds letters written to Cicero as well as by him: all of Book 8 is by M. Caelius Rufus. The heading of each letter names the writer."
     },
     {
@@ -1553,7 +1059,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "A few letters by others stand among Cicero's as enclosures. The heading of each letter names the writer where the edition prints one."
     },
     {
@@ -1572,7 +1078,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized."
     },
     {
       "title": "Epistulae ad M. Brutum",
@@ -1590,7 +1096,7 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "shareAlike": true,
-      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, translator’s notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
+      "changes": "The wording, spelling and punctuation are those of the pinned Perseus file. Words the editor adds are shown as [add:…], words the editor deletes as [del:…], and losses as [gap …]: these labels are generated from the file’s markup and are not Cicero’s words. Quotation marks are put in where the file marks a quotation and says how the print shows it. Abbreviations stand as printed; the file’s expansions are left out. Critical notes, marginal numbers and what is printed in italics are kept as notes of the section. Small capitals and the line over a numeral are not shown. A section that a chapter begins inside stands whole under that chapter. Where the file marks no chapters the sections are shown ten to a page; those pages are the reader’s. White space is normalized.",
       "state": "The collection holds letters by Brutus as well as by Cicero. The heading of each letter names the writer. The authorship of 1.16 and 1.17 is disputed."
     },
     {
@@ -2259,13 +1765,13 @@
       "state": "56 passages that ancient authors quote as Cicero’s without naming a work that can be identified. They are numbered as in the edition. Passages whose quoter does not name Cicero, or that the edition brackets, are not shown."
     }
   ],
-  "readerChanges": "The reader divides sections into the sentences its Latin analyser finds; in the editions that begin a sentence in lower case it also divides after a full stop. English stands beside the Latin section by section; it is not a word-for-word alignment.",
+  "readerChanges": "The reader divides sections into the sentences its Latin analyser finds; in the editions that begin a sentence in lower case it also divides after a full stop.",
   "facts": [
     "The reader holds 60 works of Cicero that survive whole or in part, and the fragments of 35 lost works. The text of 59 comes from the pinned Perseus collection. De legibus and the fragments are not in that collection; they were transcribed for this reader from scans of C. F. W. Müller’s printed edition.",
     "Lost works stand in their own group, “Fragments of lost works”. Each passage there is a quotation by a later author, or by Cicero himself; its notes name who quotes it. Lost works known only from reports are named under “Not in this reader”.",
     "Works that survive in part are shown as the edition prints them, with losses marked where the edition marks them. The collections of letters hold letters written to Cicero as well as by him.",
-    "English stands beside the speeches and three of the philosophical works. The other works are in Latin only. The English of De officiis and of the letters is left out of this public reader because the terms of its digital files are not settled. A section or letter with no English in the source says so.",
-    "Only De officiis II has been compared with its printed edition closely enough to correct: 23 slips of the digital Latin file, approved one by one, stand inside ⟨ ⟩ with the source’s wording in the notes. Comparison with printed pages has found about 155 more slips, in De officiis I and III and in other works; they are left as the digital files have them until each is approved. That comparison was mostly made by machine reading of scans, so other slips will remain.",
+    "The reader is in Latin only. It carries no translation; the English in it is its titles, labels and notes and the dictionary’s short meanings.",
+    "Only De officiis II has been compared with its printed edition closely enough to correct: 23 slips of the digital file, approved one by one, stand inside ⟨ ⟩ with the source’s wording in the notes. Comparison with printed pages has found about 145 more slips, in De officiis I and III and in other works; they are left as the digital files have them until each is approved. That comparison was mostly made by machine reading of scans, so other slips will remain.",
     "The word list is GoLearn’s, made from William Whitaker’s Words (free for any use), Lewis and Short’s A Latin Dictionary in the edition of the Perseus Digital Library, http://www.perseus.tufts.edu/ (CC BY-SA 4.0; glosses shortened), and names from Wiktionary by way of kaikki.org (CC BY-SA 4.0). Counts of readings come from the Perseus Latin Dependency Treebank (CC BY-SA 3.0 US).",
     "The analyser and lexicon are GoLearn Latin data. Their readings of a word are candidates, not measured accuracy claims for Cicero.",
     "[del:…], [add:…] and [gap …] are labels of this reader for what the edition marks as deleted, added or lost. Greek words inside the Latin are shown but cannot be looked up here."

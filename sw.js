@@ -20,13 +20,13 @@
  * caches this app made are touched: the origin is shared with other apps on github.io. */
 'use strict';
 
-var BUILD_ID = 'f806505ae3b1';
-var DATA_ID = '0f9cbf80fe1c';
+var BUILD_ID = '90053c08ec7d';
+var DATA_ID = 'ee430b83f44e';
 var PRECACHE = [
   "./",
-  "./assets/index-BTKbJF8E.css",
-  "./assets/index-Cc9DLZWB.js",
-  "./assets/latin--iPX180e.js",
+  "./assets/index-CvDEHHxd.js",
+  "./assets/index-D14zNAqq.css",
+  "./assets/latin-C7UHMJHN.js",
   "./assets/lexicon-ls-data-DuUtURpr.js",
   "./assets/lexicon-names-data-BIDFCMcr.js",
   "./assets/priors-data-BVNDi284.js",

@@ -1,6 +1,6 @@
 {
- "what": "Transcription slips in the pinned Perseus files of De officiis II, put right to the wording of the printed edition they transcribe. Nothing here is a conjecture.",
- "approval": "Approved by the editor in the session of 2026-12-15 (\"Yes, mark them\"), for these 25 confirmed Book II slips only. Book I is not covered.",
+ "what": "Transcription slips in the pinned Perseus file of De officiis II, put right to the wording of the printed edition they transcribe. Nothing here is a conjecture.",
+ "approval": "Approved by the editor in the session of 2026-12-15 (\"Yes, mark them\"), for the confirmed Book II slips only. Book I is not covered.",
  "mark": "Each corrected reading stands in ⟨ ⟩ in the text; the source wording is kept here and in the section's own corrections list.",
  "evidence": "Printed page: Internet Archive deofficiiswithen00ciceuoft (1928 impression), page/<scanImage>. Every row was read on the page image by the lead on 2026-12-15; rows L01–L20, E01 and E02 also by the collation agent.",
  "rows": [
@@ -258,5 +258,5 @@
    "scanImage": "n223"
   }
  ],
- "publicBuild": "The 23 Latin corrections. Two more were approved in the English translation, which this build leaves out."
+ "publicBuild": "The 23 corrections of the Latin text."
 }
